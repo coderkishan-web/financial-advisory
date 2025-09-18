@@ -98,7 +98,80 @@
   
 </section>
 
+<!-- Contact Section -->
+<section class="bg-gray-50 py-20 px-6 md:px-16 font-[Heebo] overflow-x-hidden">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
 
+    <!-- Left: Contact Form -->
+    <div class="max-w-lg mx-auto">
+      <h2 class="text-3xl font-bold text-[#213035] mb-4">Let’s Get in Touch</h2>
+      <p class="text-gray-600 mb-6">
+        Whether you’re exploring <span class="font-semibold text-[#C39A3B]">M&A opportunities</span>, need 
+        <span class="font-semibold text-[#C39A3B]">tax & regulatory guidance</span>, or want to see how 
+        our <span class="font-semibold text-[#C39A3B]">AI-powered solutions</span> can simplify complexity — 
+        we’re here to help you make confident business decisions.
+      </p>
+
+      <form class="space-y-4">
+        <!-- Name Fields -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <input type="text" placeholder="First name" required
+            class="w-full border border-gray-400 rounded-lg px-4 py-2 focus:ring-2 focus:ring-[#C39A3B] outline-none" />
+          <input type="text" placeholder="Last name" required
+            class="w-full border border-gray-400 rounded-lg px-4 py-2 focus:ring-2 focus:ring-[#C39A3B] outline-none" />
+        </div>
+
+        <!-- Email & Phone -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <input type="email" placeholder="Email" required
+            class="w-full border border-gray-400 rounded-lg px-4 py-2 focus:ring-2 focus:ring-[#C39A3B] outline-none" />
+          <input type="tel" placeholder="Phone number"
+            class="w-full border border-gray-400 rounded-lg px-4 py-2 focus:ring-2 focus:ring-[#C39A3B] outline-none" />
+        </div>
+
+        <!--Service Dropdown -->
+        <div class="relative w-full max-w-lg" id="customDropdown">
+          <!-- Dropdown Button -->
+          <button type="button" id="dropdownButton"
+            class="w-full flex justify-between items-center border border-gray-400 rounded-lg px-4 py-3 bg-white text-gray-700 font-medium focus:ring-2 focus:ring-[#C39A3B] outline-none transition">
+            <span id="selectedService">Select a Service</span>
+            <!-- Chevron Icon -->
+            <svg class="w-5 h-5 text-[#213035] transition-transform duration-300" id="dropdownIcon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+
+          <!-- Dropdown Menu -->
+          <ul id="dropdownMenu"
+            class="absolute mt-2 w-full bg-white border border-gray-300 rounded-lg shadow-lg opacity-0 invisible transition-all duration-300 max-h-60 overflow-y-auto z-10">
+            <li data-value="m&a" class="dropdown-item px-4 py-2 hover:bg-[#a3d8ff] hover:text-[#213035] cursor-pointer">Restructuring Services - NPA Resolution & Asset Recovery</li>
+            <li data-value="tax" class="dropdown-item px-4 py-2 hover:bg-[#a3d8ff] hover:text-[#213035] cursor-pointer">Business Advisory - Capital Raising & Strategic Partnerships</li>
+            <li data-value="strategy" class="dropdown-item px-4 py-2 hover:bg-[#a3d8ff] hover:text-[#213035] cursor-pointer">M&A Advisory - Transaction Support & Due Diligence</li>
+            <li data-value="compliance" class="dropdown-item px-4 py-2 hover:bg-[#a3d8ff] hover:text-[#213035] cursor-pointer">Tax Services - Corporate & International Tax Advisory</li>
+            <li data-value="succession" class="dropdown-item px-4 py-2 hover:bg-[#a3d8ff] hover:text-[#213035] cursor-pointer">Family Office - Succession Planning & Wealth Management</li>
+            <li data-value="ai" class="dropdown-item px-4 py-2 hover:bg-[#a3d8ff] hover:text-[#213035] cursor-pointer">Regulatory Services - Compliance & Corporate Governance</li>
+          </ul>
+        </div>
+
+        <!-- Message -->
+        <textarea placeholder="Your Message" rows="4" required
+          class="w-full border border-gray-400 rounded-lg px-4 py-2 focus:ring-2 focus:ring-[#C39A3B] outline-none"></textarea>
+
+        <!-- Submit Button -->
+        <button type="submit"
+          class="w-full bg-[#213035] hover:bg-[#C39A3B] hover:text-[#213035] text-white font-semibold py-3 rounded-full transition duration-300">
+          Submit
+        </button>
+      </form>
+    </div>
+
+    <!-- Right: Image -->
+    <div class="w-full h-full flex justify-center" data-aos="fade-left" data-aos-duration="1000">
+      <img src="assets/images/11.jpg" alt="Contact Us" class="rounded-2xl object-cover h-full max-h-[520px] w-auto shadow-lg" />
+    </div>
+
+  </div>
+</section>
 
 <!-- footer -->
 <footer class="bg-white border-t border-gray-300 px-4 overflow-x-hidden">
@@ -173,7 +246,40 @@
 <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
 <script src="script.js"></script>
 
+<!-- Form dropdown Script -->
+<script>
+  const dropdownBtn = document.getElementById("dropdownButton");
+  const dropdownMenu = document.getElementById("dropdownMenu");
+  const dropdownIcon = document.getElementById("dropdownIcon");
+  const selectedService = document.getElementById("selectedService");
 
+  // Toggle dropdown
+  dropdownBtn.addEventListener("click", () => {
+    dropdownMenu.classList.toggle("opacity-100");
+    dropdownMenu.classList.toggle("visible");
+    dropdownMenu.classList.toggle("opacity-0");
+    dropdownIcon.classList.toggle("rotate-180");
+  });
+
+  // Handle option select
+  document.querySelectorAll(".dropdown-item").forEach(item => {
+    item.addEventListener("click", () => {
+      selectedService.textContent = item.textContent;
+      dropdownMenu.classList.remove("opacity-100", "visible");
+      dropdownMenu.classList.add("opacity-0");
+      dropdownIcon.classList.remove("rotate-180");
+    });
+  });
+
+  // Close when clicking outside
+  window.addEventListener("click", (e) => {
+    if (!document.getElementById("customDropdown").contains(e.target)) {
+      dropdownMenu.classList.remove("opacity-100", "visible");
+      dropdownMenu.classList.add("opacity-0");
+      dropdownIcon.classList.remove("rotate-180");
+    }
+  });
+</script>
 
 </body>
 </html>
