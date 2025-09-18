@@ -80,24 +80,35 @@ const wrapper = document.getElementById("ctaWrapper");
 
 
 
-//<!-- JS for Mobile Menu + Active Links -->
+// Mobile Menu Toggle
+const menuToggle = document.getElementById("menu-toggle");
+const mobileMenu = document.getElementById("mobile-menu");
 
-  const menuToggle = document.getElementById("menu-toggle");
-  const mobileMenu = document.getElementById("mobile-menu");
-
+if (menuToggle) {
   menuToggle.addEventListener("click", () => {
     mobileMenu.classList.toggle("hidden");
   });
+}
 
-  // Active link underline effect
-  const navLinks = document.querySelectorAll(".nav-link");
-  const currentPath = window.location.pathname;
+// Active link underline effect
+const navLinks = document.querySelectorAll(".nav-link");
 
-  navLinks.forEach(link => {
-    if (link.getAttribute("href") && currentPath.includes(link.getAttribute("href"))) {
-      link.classList.add("active-link");
-    }
-  });
+// Get current page name (last part of path)
+let currentPage = window.location.pathname.split("/").pop();
+
+// Default to index.html if path is empty (root domain)
+if (currentPage === "") {
+  currentPage = "index.html";
+}
+
+navLinks.forEach(link => {
+  const linkPage = link.getAttribute("href").split("/").pop();
+
+  if (linkPage === currentPage) {
+    link.classList.add("active-link");
+  }
+});
+
 
 
 
