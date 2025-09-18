@@ -25,3 +25,5 @@ font-family: 'Sora', sans-serif;
     0% { transform: translateX(-100%) rotate(25deg); }
     100% { transform: translateX(100%) rotate(25deg); }
   }
+
+

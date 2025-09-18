@@ -78,23 +78,14 @@ const wrapper = document.getElementById("ctaWrapper");
   });
 
 
-  // News swiper
-const swiper = new Swiper(".myNewsSwiper", {
-    slidesPerView: 1,
-    spaceBetween: 20,
-    pagination: {
-      el: ".swiper-pagination",
-      clickable: true,
-    },
-    breakpoints: {
-      640: {
-        slidesPerView: 1.5,
-      },
-      768: {
-        slidesPerView: 2,
-      },
-      1024: {
-        slidesPerView: 3,
-      },
-    },
-  });
+
+
+
+
+
+
+
+
+
+
+

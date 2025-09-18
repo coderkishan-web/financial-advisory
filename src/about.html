@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="output.css" rel="stylesheet"> 
+  <title>Consultant Mockup</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Heebo&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+  <!-- Swiper CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Hide scrollbar (optional but looks cleaner) -->
+<style>
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  @media screen and (max-width: 1024px) {
+    section {
+    overflow-x: hidden;
+  }
+  }
+  
+  </style>
+</head>
+<body class="text-[#20282D] overflow-x-hidden">
+
+<!-- NAVBAR -->
+<header class="w-full mx-auto bg-[#E1EAEA] px-4 md:px-10 py-4 flex items-center justify-between border-b border-gray-300">
+  <div class="flex items-center space-x-2">
+    <img src="assets/images/trustone_logo.png" class="w-auto h-12 md:h-14"></img>
+  </div>
+
+  <!-- Desktop Menu -->
+  <nav class="hidden md:flex space-x-8 text-md font-semibold">
+    <a href="index.html" class="hover:text-[#213035] transition">Home</a>
+    <a href="#" class="hover:text-[#213035] transition">About us</a>
+    <a href="#" class="hover:text-[#213035] transition">Services</a>
+    <a href="#" class="hover:text-[#213035] transition">Insights</a>
+    <a href="#" class="hover:text-[#213035] transition">Careers</a>
+    <a href="#" class="hover:text-[#213035] transition">Contact Us</a>
+  </nav>
+
+  <div class="hidden md:flex">
+    <a href="#" class="px-5 py-2 bg-white/90 rounded-full hover:scale-105 duration-400 text-md font-semibold hover:bg-white shadow">Get a Quote</a>
+  </div>
+
+  <!-- Mobile Menu Toggle -->
+  <div class="md:hidden">
+    <button id="menu-toggle" class="text-2xl text-[#213035]">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="md:hidden hidden bg-white px-4 py-3 space-y-2">
+  <a href="#" class="block">Home</a>
+  <a href="#" class="block">About us</a>
+  <a href="#" class="block">Services</a>
+  <a href="#" class="block">Insights</a>
+  <a href="#" class="block">Careers</a>
+  <a href="#" class="block font-medium">Contact Us</a>
+</div>
+
+ <div class="">
+     <section class="relative h-[50vh] min-h-[400px] bg-cover bg-center bg-no-repeat overflow-hidden " 
+             style="background-image: url('assets/images/hero1.png'); background-attachment: fixed;">
+
+
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-[#1d3444]/30"></div>
+        
+        <!-- Content Container -->
+        <div class="relative z-10 h-full flex flex-col justify-end items-left px-28 py-12 ">
+            
+            <!-- Main Heading -->
+            <h1 class="text-2xl md:text-4xl lg:text-6xl font-bold text-white  mb-1 tracking-wide">
+                About Us
+            </h1>
+            
+            <!-- Breadcrumb Navigation -->
+            <nav class="flex items-center space-x-3 text-base md:text-lg z-20">
+                <a href="index.html" class="text-white hover:text-blue-400 transition-colors duration-300 font-medium">
+                    Home
+                </a>
+                <span class="text-[#C79636] text-xl font-bold">/</span>
+                <span class="text-[#C79636] font-semibold">About Us</span>
+            </nav>
+            
+        </div>
+        
+    </section>
+   </div>
+
+<!-- Why Choose Us Section -->
+<section class="min-h-[120vh]  pb-24 pt-10 lg:pt-0 overflow-hidden flex items-center font-[Heebo]">
+  <div class="max-w-7xl mx-auto px-6 text-center w-full">
+    <div class="flex flex-col justify-center items-center ">
+      <!-- Center Title -->
+      <h2 class="font-title text-3xl md:text-5xl mb-4 font-[Sora]" data-aos="fade-up" data-aos-duration="1200">
+        Why Choose <br class="hidden md:block"> TrustOne Advisors?
+      </h2>
+      <p class="text-sm md:text-base  max-w-sm mx-auto mb-16" data-aos="fade-up" data-aos-delay="200">
+        TrustOne Advisors is a new-age commercial consulting and legal advisory firm that blends deep
+subject-matter expertise with cutting-edge AI-powered platforms. We help businesses, investors,
+and families make confident decisions in M&A, tax, compliance, and strategic growth.
+      </p>
+    </div>
+
+    <!-- Floating Cards -->
+    <div class="relative w-full hidden md:hidden lg:block">
+      <!-- Card 1 -->
+      <div id="card1"
+        class="absolute left-60 top-1/2 -translate-y-1/2 -translate-x-1/2 text-white bg-[#1D3444] rounded-lg p-6 lg:py-8 w-64 shadow-lg"
+      >
+        <div class="flex flex-col items-center">
+          <div class="bg-[#C79636] w-14 h-14 flex items-center justify-center rounded-full mb-4">
+            <i class="fas fa-users text-2xl"></i>
+          </div>
+          <h3 class="font-title text-lg mb-2 font-[Sora]">Multidisciplinary Expertise</h3>
+          <p class="text-sm text-center">Chartered accountants &amp; legal experts under one roof.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div id="card2"
+        class="absolute left-32 top-1/2 translate-y-12 text-white bg-[#1D3444] rounded-lg p-6 lg:py-8 w-64 shadow-lg"
+      >
+        <div class="flex flex-col items-center">
+          <div class="bg-[#C79636] w-14 h-14 flex items-center justify-center rounded-full mb-4">
+            <i class="fas fa-award text-2xl"></i>
+          </div>
+          <h3 class="font-title text-lg mb-2 font-[Sora]">Proven Track Record</h3>
+          <p class="text-sm text-center">15+ years of successful advisory.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div id="card3"
+        class="absolute right-60 top-1/2 -translate-y-1/2 translate-x-1/2 text-white bg-[#1D3444] rounded-lg p-6 lg:py-8 w-64 shadow-lg"
+      >
+        <div class="flex flex-col items-center">
+          <div class="bg-[#C79636] w-14 h-14 flex items-center justify-center rounded-full mb-4">
+            <i class="fas fa-handshake text-2xl"></i>
+          </div>
+          <h3 class="font-title text-lg mb-2 font-[Sora]">Client-Centric Approach</h3>
+          <p class="text-sm text-center">Custom strategies aligned with your business needs.</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div id="card4"
+        class="absolute right-32 top-1/2 translate-y-12 text-white bg-[#1D3444] rounded-lg p-6 lg:py-8 w-64 shadow-lg"
+      >
+        <div class="flex flex-col items-center">
+          <div class="bg-[#C79636] w-14 h-14 flex items-center justify-center rounded-full mb-4">
+            <i class="fas fa-map-marker-alt text-2xl"></i>
+          </div>
+          <h3 class="font-title text-lg mb-2 font-[Sora]">Pan-India Presence</h3>
+          <p class="text-sm text-center">Local expertise, national scale.</p>
+        </div>
+      </div>
+
+      <!-- Card 5 (AI-Enhanced Services) -->
+      <div
+        class="absolute left-1/2 top-[80%] -translate-x-1/2 text-white bg-[#1D3444] rounded-lg p-6 lg:py-8 w-64 shadow-lg"
+        style="z-index:1"
+      >
+        <div class="flex flex-col items-center">
+          <div class="bg-[#C79636] w-14 h-14 flex items-center justify-center rounded-full mb-4">
+            <i class="fas fa-robot text-2xl"></i>
+          </div>
+          <h3 class="font-title text-lg mb-2 font-[Sora]">AI-Enhanced Services</h3>
+          <p class="text-sm text-center">Faster, smarter, more reliable outcomes.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile/Tablet Cards -->
+    <div class="relative w-full grid grid-cols-1 md:grid-cols-2 justify-items-center items-center flex-col gap-10 lg:hidden mt-5">
+      <!-- Card 1 -->
+      <div class="bg-white text-[#222222] rounded-lg p-6 lg:py-8 w-64 shadow-lg">
+        <div class="flex flex-col items-center">
+          <div class="bg-[#C79636] w-14 h-14 flex items-center justify-center rounded-full mb-4">
+            <i class="fas fa-users text-2xl"></i>
+          </div>
+          <h3 class="font-title text-lg mb-2">Multidisciplinary Expertise</h3>
+          <p class="text-sm text-center">Chartered accountants &amp; legal experts under one roof.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white text-[#222222] rounded-lg p-6 lg:py-8 w-64 shadow-lg">
+        <div class="flex flex-col items-center">
+          <div class="bg-[#C79636] w-14 h-14 flex items-center justify-center rounded-full mb-4">
+            <i class="fas fa-award text-2xl"></i>
+          </div>
+          <h3 class="font-title text-lg mb-2">Proven Track Record</h3>
+          <p class="text-sm text-center">15+ years of successful advisory.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white text-[#222222] rounded-lg p-6 lg:py-8 w-64 shadow-lg">
+        <div class="flex flex-col items-center">
+          <div class="bg-[#C79636] w-14 h-14 flex items-center justify-center rounded-full mb-4">
+            <i class="fas fa-handshake text-2xl"></i>
+          </div>
+          <h3 class="font-title text-lg mb-2">Client-Centric Approach</h3>
+          <p class="text-sm text-center">Custom strategies aligned with your business needs.</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white text-[#222222] rounded-lg p-6 lg:py-8 w-64 shadow-lg">
+        <div class="flex flex-col items-center">
+          <div class="bg-[#C79636] w-14 h-14 flex items-center justify-center rounded-full mb-4">
+            <i class="fas fa-map-marker-alt text-2xl"></i>
+          </div>
+          <h3 class="font-title text-lg mb-2">Pan-India Presence</h3>
+          <p class="text-sm text-center">Local expertise, national scale.</p>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-white text-[#222222] rounded-lg p-6 lg:py-8 w-64 shadow-lg">
+        <div class="flex flex-col items-center">
+          <div class="bg-[#C79636] w-14 h-14 flex items-center justify-center rounded-full mb-4">
+            <i class="fas fa-robot text-2xl"></i>
+          </div>
+          <h3 class="font-title text-lg mb-2">AI-Enhanced Services</h3>
+          <p class="text-sm text-center">Faster, smarter, more reliable outcomes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="  py-16 px-4 sm:px-6 lg:px-20 xl:px-32">
+  <div class="max-w-7xl mx-auto">
+    <!-- Main Row -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+      <!-- Image -->
+      <div data-aos="fade-right">
+        <img src="assets/images/1.png" alt="About Us" class="w-full object-cover" >
+      </div>
+
+      <!-- Text Content -->
+      <div data-aos="fade-left">
+        <p class="text-sm uppercase tracking-wide text-[#C79636] mb-2">About us</p>
+        <h2 class="text-3xl sm:text-4xl font-[Sora] font-bold mb-4">
+          Empowering Confident Decisions
+        </h2>
+        <p class="text-gray-700 mb-4">
+          TrustOne Advisors is a new-age commercial consulting and legal advisory firm that blends deep subject-matter expertise with cutting-edge AI-powered platforms. We help businesses, investors, and family offices make confident decisions in M&A, taxation, compliance, and strategic growth.
+
+
+        </p>
+        <p class="text-gray-700 mb-6">
+          With a team of chartered accountants, lawyers, and industry specialists, we deliver solutions that are practical, technology-driven, and designed to safeguard your business while maximizing opportunities.
+        </p>
+
+        <!-- Key Points -->
+        <ul class="space-y-3">
+          <li class="flex items-center gap-2">
+            <i class="fas fa-check text-[#C79636]"></i>
+            Multidisciplinary Expertise
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="fas fa-check text-[#C79636]"></i>
+            15+ Years of Advisory
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="fas fa-check text-[#C79636]"></i>
+            AI-Driven Compliance
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="fas fa-check text-[#C79636]"></i>
+            Client-Focused Solutions
+          </li>
+        </ul>
+
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!--Team  -->
+  <section class="px-6 lg:px-20 py-20 w-full space-y-12">
+
+    <!-- Heading Section -->
+    <div class="space-y-4 flex flex-col md:flex-row justify-between">
+     <div>
+       <p class="text-sm uppercase tracking-wide text-[#C79636] mb-2" data-aos="fade-right">
+        Key People
+      </p>
+      <h2 class="text-3xl sm:text-4xl font-[Sora] font-bold mb-4" data-aos="fade-left">
+        Our Professional<br/> Experts.
+      </h2>
+     </div>
+      <!-- Leadership Highlight Paragraph -->
+      <div class="rounded-2xl p-6 md:p-10  max-w-3xl " data-aos="fade-up" data-aos-delay="150">
+        <p class="text-base md:text-md font-medium text-gray-700">
+          Our leadership team comprises Chartered Accountants, Lawyers, and Industry Specialists with
+          decades of combined experience in transaction advisory, restructuring, corporate law, and
+          regulatory affairs. Their vision is backed by a strong execution team trained in AI-enabled
+          diligence and compliance.
+        </p>
+      </div>
+    </div>
+
+  
+    <!-- Team Member Section -->
+    <div class="flex flex-col lg:flex-row items-start gap-10">
+  
+      <!-- Left Info Card -->
+      <div class="bg-[#C79636] rounded-3xl p-8 flex flex-col justify-between min-h-[400px] w-full lg:w-1/3" id="team-info" data-aos="fade-up">
+        <div>
+          <h3 class="text-xl text-white font-semibold mb-1" id="member-name">Sanat Bhat</h3>
+          <p class="text-white text-sm mb-4" id="member-role">Founder & Partner .</p>
+          <p class="text-sm text-white leading-relaxed" id="member-desc">
+        Gold medalist Chartered Accountant, CFA, FRM with expertise in M&A, Investment Banking, Transaction Advisory, Corporate Structuring, Fundraising, and Debt Syndication. Specialist in Financial, Legal & Operational Due Diligence across Real Estate, Manufacturing, Financial Services, and IT sectors.
+
+          </p>
+        </div>
+        <div class="flex items-center justify-between mt-6">
+          <!-- Social Icons -->
+          <div class="flex space-x-4 text-black text-lg">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+          <!-- Arrow Button -->
+          <button class="bg-black text-white rounded-full p-3 hover:scale-105 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+  
+      <!-- Swiper Slider -->
+      <div class="w-full lg:w-2/3" data-aos="fade-left">
+        <div class="swiper teamSwiper">
+          <div class="swiper-wrapper">
+  
+          
+            
+  
+            <!-- Slide 1 -->
+            <div class="swiper-slide">
+              <img src="assets/team/6.png" alt="Team Member 2" class="rounded-3xl border-4 border-transparent hover:border-[#C79636] transition-all object-cover w-full h-[400px]" />
+            </div>
+  
+            <!-- Slide 2 -->
+            <div class="swiper-slide">
+              <img src="assets/team/9.png" alt="Team Member 2" class="rounded-3xl border-4 border-transparent hover:border-[#C79636] transition-all object-cover w-full h-[400px]" />
+            </div>
+  
+            <!-- Slide 3 -->
+            <div class="swiper-slide">
+              <img src="assets/team/10.png" alt="Team Member 3" class="rounded-3xl border-4 border-transparent hover:border-[#C79636] transition-all object-cover w-full h-[400px]" />
+            </div>
+             <!-- Slide 4 -->
+            <div class="swiper-slide">
+              <img src="assets/team/7.png" alt="Team Member 3" class="rounded-3xl border-4 border-transparent hover:border-[#C79636] transition-all object-cover w-full h-[400px]" />
+            </div>
+              <!-- Slide 5 -->
+            <div class="swiper-slide">
+              <img src="assets/team/8.png" alt="Team Member 1" class="rounded-3xl border-4 border-transparent hover:border-[#C79636] transition-all object-cover w-full h-[400px]" />
+            </div>
+              <!-- Slide 6 -->
+            <div class="swiper-slide">
+              <img src="assets/team/5.png" alt="Team Member 1" class="rounded-3xl border-4 border-transparent hover:border-[#C79636] transition-all object-cover w-full h-[400px]" />
+            </div>
+
+  
+          </div>
+        </div>
+      </div>
+  
+    </div>
+  </section>
+
+
+<!-- why us  -->
+ <section class=" py-20" >
+  <div class="max-w-7xl mx-auto px-4 lg:px-8">
+    
+    <!-- Header -->
+    <div class="mb-10">
+      <h2 class="text-4xl font-semibold text-gray-900 section-title py-3">About Us</h2>
+      <p class="text-gray-600 mt-2 font-medium max-w-2xl">
+        TrustOne Advisors delivers expert commercial consulting and legal advisory services, blending deep industry knowledge with innovative AI-powered solutions. We empower clients to make confident, future-ready decisions in a rapidly evolving business landscape.
+      </p>
+    </div>
+
+    <!-- Tabs -->
+    <div class="flex gap-4 mb-10">
+      <button onclick="showTab('vision')" id="btn-vision" class="px-6 py-2 border rounded-full bg-gray-200 text-gray-800 font-medium">
+        Our Values
+      </button>
+      <button onclick="showTab('mission')" id="btn-mission" class="px-6 py-2 border rounded-full text-gray-600 hover:bg-gray-100">
+        Our Strengths
+      </button>
+      <button onclick="showTab('approach')" id="btn-approach" class="px-6 py-2 border rounded-full text-gray-600 hover:bg-gray-100">
+        Our Approach
+      </button>
+    </div>
+
+    <!-- Content -->
+    <div class="grid lg:grid-cols-2 gap-10 items-center">
+      <!-- Left Text -->
+      <div id="tab-content">
+        <span class="text-[#C79636] font-medium block" id="tab-title">Our Values</span>
+        <h1 id="tab-headinggg" class="text-2xl lg:text-3xl font-bold mt-2 mb-4 leading-snug">
+          Integrity, Excellence, and Innovation at Our Core
+        </h1>
+        <p id="tab-paragraph" class="text-gray-600 mb-6">
+          At TrustOne Advisors, every solution is anchored in ethics and transparency. Your business objectives define our strategy, and we leverage technology to deliver faster, sharper insights. Excellence is reflected in the precision and depth we bring to every transaction.
+        </p>
+        <ul id="tab-list" class="space-y-3 text-gray-800">
+          <li><i class="fas fa-check text-[#C79636] mr-2"></i>Integrity First – Ethics and transparency in every solution</li>
+          <li><i class="fas fa-check text-[#C79636] mr-2"></i>Client Success – Your objectives drive our strategy</li>
+          <li><i class="fas fa-check text-[#C79636] mr-2"></i>Innovation – Technology for sharper, faster insights</li>
+          <li><i class="fas fa-check text-[#C79636] mr-2"></i>Excellence – Precision and depth in every transaction</li>
+        </ul>
+      </div>
+
+      <!-- Right Image -->
+      <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+        <img src="assets/images/8.png" 
+             class="rounded-xl shadow-lg w-full h-96 object-cover" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<!-- footer -->
+<footer class="bg-white border-t border-gray-300 px-4">
+  <div class="max-w-6xl mx-auto text-center py-10 border-b border-[#213035] md:text-left">
+    <!-- Logo -->
+    <div class="flex flex-col items-center  mb-8">
+      <a href="index.html"><img src="assets/images/trustone_logo.png" alt="Consultant Logo" class="h-12 md:h-14 mb-2"></a>
+      <!-- <span class="text-gray-800 font-medium">consultant</span> -->
+    </div>
+
+    <!-- Footer Links -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-8">
+      <div>
+        <h4 class="font-semibold text-sm mb-3">Support</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="#" class="hover:text-gray-900">Weekly Demos</a></li>
+          <li><a href="#" class="hover:text-gray-900">Contact Us</a></li>
+          <li><a href="#" class="hover:text-gray-900">Report a Bug</a></li>
+          <li><a href="#" class="hover:text-gray-900">Request a New Feature</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-sm mb-3">About</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="#" class="hover:text-gray-900">Gallery</a></li>
+          <li><a href="#" class="hover:text-gray-900">Catalogues</a></li>
+          <li><a href="#" class="hover:text-gray-900">Blog</a></li>
+          <li><a href="#" class="hover:text-gray-900">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-sm mb-3">Help</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="#" class="hover:text-gray-900">Help Center</a></li>
+          <li><a href="#" class="hover:text-gray-900">Information</a></li>
+          <li><a href="#" class="hover:text-gray-900">Community</a></li>
+          <li><a href="#" class="hover:text-gray-900">Creator Programme</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-sm mb-3">Product</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="#" class="hover:text-gray-900">Contact</a></li>
+          <li><a href="#" class="hover:text-gray-900">Reviews</a></li>
+          <li><a href="#" class="hover:text-gray-900">Dupe.fixomech</a></li>
+          <li><a href="#" class="hover:text-gray-900">Pricing</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-6xl flex justify-between mx-auto"> 
+    <p class="text-sm text-gray-600 py-6">© 2023 Consultant. All rights reserved.</p>
+    <!-- socials -->
+    <div class="flex justify-center space-x-4 py-6">
+      <a href="#" class="text-gray-600 hover:text-gray-900">
+        <i class="fab fa-facebook"></i>
+      </a>
+      <a href="#" class="text-gray-600 hover:text-gray-900">
+        <i class="fab fa-twitter"></i>
+      </a>
+      <a href="#" class="text-gray-600 hover:text-gray-900">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+    <p class="text-sm text-gray-600 py-6">Designed & Developed by <a href="https://benzenecorp.com" class="hover:text-gray-900">Benzene Corporation</a></p>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+<script>
+  
+ const tabData = {
+    vision: {
+      title: "Our Values",
+      heading: "Integrity, Excellence, and Innovation at Our Core",
+      paragraph: "At TrustOne Advisors, every solution is anchored in ethics and transparency. Your business objectives define our strategy, and we leverage technology to deliver faster, sharper insights. Excellence is reflected in the precision and depth we bring to every transaction.",
+      list: [
+      "Integrity First – Ethics and transparency in every solution",
+      "Client Success – Your objectives drive our strategy",
+      "Innovation – Technology for sharper, faster insights",
+      "Excellence – Precision and depth in every transaction"
+      ]
+    },
+    mission: {
+      title: "Our Strengths",
+      heading: "Expertise, Track Record, and Nationwide Reach",
+      paragraph: "Our multidisciplinary team of chartered accountants and legal experts brings over 15 years of experience in restructuring, M&A, tax, and compliance across industries. With a pan-India presence and proprietary AI platforms, we deliver local expertise with nationwide impact.",
+      list: [
+      "Multidisciplinary Expertise – Chartered accountants & legal experts under one roof",
+      "Proven Track Record – 15+ years across restructuring, M&A, tax, and compliance",
+      "Pan-India Presence – Local expertise, nationwide reach",
+      "AI Advantage – Proprietary platform for contract review, due diligence, and compliance monitoring"
+      ]
+    },
+    approach: {
+      title: "Our Approach",
+      heading: "Future-Ready, Client-Focused, and Risk-Aware Advisory",
+      paragraph: "We believe advisory must be future-ready, client-focused, and risk-aware. Our approach combines strategic advisory grounded in law and commercial sense, technology-infused analysis for speed and accuracy, and tailored solutions designed around your unique goals and industry challenges.",
+      list: [
+      "Strategic Advisory grounded in law, regulation, and commercial sense",
+      "Technology-Infused Analysis for speed and accuracy",
+      "Tailored Solutions for your unique goals and industry challenges"
+      ]
+    }
+  };
+
+  function showTab(tab) {
+    document.getElementById("tab-title").innerText = tabData[tab].title;
+    document.getElementById("tab-headinggg").innerText = tabData[tab].heading;
+    document.getElementById("tab-paragraph").innerText = tabData[tab].paragraph;
+
+    const listEl = document.getElementById("tab-list");
+    listEl.innerHTML = "";
+    tabData[tab].list.forEach(item => {
+      const li = document.createElement("li");
+      li.textContent = item;
+      listEl.appendChild(li);
+    });
+
+    // Update button styles
+    ["Values", "Strengths", "Approach"].forEach(t => {
+      const btn = document.getElementById(`btn-${t}`);
+      if (t === tab) {
+        btn.classList.add("bg-gray-200", "text-gray-800", "font-medium");
+        btn.classList.remove("text-gray-600");
+      } else {
+        btn.classList.remove("bg-gray-200", "text-gray-800", "font-medium");
+        btn.classList.add("text-gray-600");
+      }
+    });
+  }
+
+
+  
+//div parallex effect
+function parallaxScroll() {
+    const scrollY = window.scrollY;
+    document.getElementById('card1').style.transform = `translate(-20%, calc(-50% + ${scrollY * -0.1}px))`;
+    document.getElementById('card2').style.transform = `translateY(calc(3rem + ${scrollY * -0.15}px))`;
+    document.getElementById('card3').style.transform = `translate(20%, calc(-50% + ${scrollY * -0.2}px))`;
+    document.getElementById('card4').style.transform = `translateY(calc(3rem + ${scrollY * -0.25}px))`;
+  }
+  window.addEventListener('scroll', parallaxScroll);
+
+
+    document.querySelectorAll(".accordion-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector(".icon");
+
+        if (content.classList.contains("open")) {
+          content.classList.remove("open");
+          icon.textContent = "+";
+        } else {
+          document.querySelectorAll(".accordion-content").forEach((c) => c.classList.remove("open"));
+          document.querySelectorAll(".icon").forEach((i) => i.textContent = "+");
+          content.classList.add("open");
+          icon.textContent = "×";
+        }
+      });
+    });
+</script>
+
+
+<script>
+  const teamInfo = [
+    {
+      name: "Sanat Bhat",
+      role: "Founder & Partner .",
+      desc: "Gold medalist Chartered Accountant, CFA, FRM with expertise in M&A, Investment Banking, Transaction Advisory, Corporate Structuring, Fundraising, and Debt Syndication. Specialist in Financial, Legal & Operational Due Diligence across Real Estate, Manufacturing, Financial Services, and IT sectors."
+    },
+    {
+      name: "Kenneth D’souza",
+      role: "Director Sales.",
+      desc: "30+ years in financial solutions with expertise in business development for treasury, risk, and enterprise banking, holding leadership roles at Intellect Design and KrisFinSoftware."
+    },
+    {
+      name: "Balaji Venkatraman",
+      role: "Director Tech & Growth.",
+      desc: "Business leader with 30+ years’ experience, two successful exits, and $100M+ global P&L expertise in scaling revenues and AI/ML SaaS, managed services, and large-scale system integration."
+    },
+    {
+      name: "Priyal Agarwal",
+      role: "",
+      desc: "Associate Chartered Accountant with 5+ years’ experience at EY and Deloitte. Specializes in Direct Taxes, Transfer Pricing, and Corporate Compliance, with strong expertise in regulatory representation and efficiency."
+    },
+    {
+      name: "Pranay D. Vaidya",
+      role: "",
+      desc: "Practicing Company Secretary, founder of Pranay D. Vaidya & Co. Provides one-stop corporate compliance solutions under Company Law, RBI, and SEBI regulations."
+    },
+    {
+      name: "Sivaramakrishnan",
+      role: "",
+      desc: "National Law University graduate with experience at Lakshmikumaran & Sridharan and Senior Advocate chambers. Expert in fintech compliance, technology law, digital lending, and cross-border investment structuring."
+    }
+  ];
+
+  var swiper = new Swiper(".teamSwiper", {
+    slidesPerView: 1.2,
+    spaceBetween: 20,
+    autoplay: {
+      delay: 1500,
+      disableOnInteraction: false,
+    },
+    breakpoints: {
+      768: {
+        slidesPerView: 2.5,
+      },
+    },
+    on: {
+      slideChange: function () {
+        const index = swiper.realIndex;
+
+        // Update text content
+        document.getElementById('member-name').textContent = teamInfo[index].name;
+        document.getElementById('member-role').textContent = teamInfo[index].role;
+        document.getElementById('member-desc').textContent = teamInfo[index].desc;
+
+        // Reset all borders
+        document.querySelectorAll(".teamSwiper .swiper-slide img").forEach((img, i) => {
+          img.classList.remove("border-[#C79636]");
+          img.classList.add("border-transparent");
+        });
+
+        // Highlight current member
+        const activeSlide = document.querySelectorAll(".teamSwiper .swiper-slide img")[index];
+        if (activeSlide) {
+          activeSlide.classList.remove("border-transparent");
+          activeSlide.classList.add("border-[#C79636]");
+        }
+      }
+    }
+  });
+
+  // Trigger initial highlight
+  document.querySelector(".teamSwiper .swiper-slide img").classList.remove("border-transparent");
+  document.querySelector(".teamSwiper .swiper-slide img").classList.add("border-[#C79636]");
+</script>
+
+
+
+
+</body>
+</html>
