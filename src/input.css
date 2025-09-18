@@ -27,3 +27,37 @@ font-family: 'Sora', sans-serif;
   }
 
 
+.nav-link {
+    position: relative;
+    color: #213035;
+    transition: color 0.3s ease;
+  }
+
+  .nav-link:hover {
+    color: #c39a3b;
+  }
+
+  /* Offset underline effect */
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background-color: #c39a3b;
+    transition: width 0.3s ease;
+  }
+
+  .nav-link:hover::after {
+    width: 100%;
+  }
+
+  /* Active link highlight */
+  .active-link {
+    color: #c39a3b !important;
+  }
+
+  .active-link::after {
+    width: 100%;
+  }

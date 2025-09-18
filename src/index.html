@@ -20,42 +20,65 @@
 <body class="text-[#20282D] overflow-x-hidden">
 
 <!-- NAVBAR -->
-<header class="w-full mx-auto bg-[#E1EAEA] px-4 md:px-10 py-4 flex items-center justify-between border-b border-gray-300">
-  <div class="flex items-center space-x-2">
-    <img src="assets/images/trustone_logo.png" class="w-auto h-12 md:h-14"></img>
+<header class="w-full bg-[#E1EAEA] border-b border-gray-300 font-[Heebo] sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 md:px-8">
+    <div class="flex items-center justify-around lg:grid lg:grid-cols-3 py-4">
+
+      <!-- Left Nav (lg only) -->
+      <nav class="hidden lg:flex space-x-8 text-md font-semibold justify-start">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="services.html" class="nav-link">Services</a>
+      </nav>
+
+      <!-- Logo Center (lg) -->
+      <div class="flex justify-center">
+        <a href="index.html">
+          <img src="assets/images/trustone_logo.png" class="h-12 md:h-14 w-auto" alt="TrustOne Logo">
+        </a>
+      </div>
+
+      <!-- Right Nav (lg only) -->
+      <div class="hidden lg:flex items-center font-semibold  space-x-8 justify-end">
+        <a href="insights.html" class="nav-link">Insights</a>
+        <a href="career.html" class="nav-link">Careers</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="#" class="px-5 py-2 bg-white/90 rounded-full hover:scale-105 transition duration-300 text-md font-semibold hover:bg-white shadow">Get a Quote</a>
+      </div>
+
+      <!-- Mobile Hamburger -->
+      <div class="lg:hidden flex items-center">
+        <button id="menu-toggle" class="text-2xl text-[#213035]">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
   </div>
 
-  <!-- Desktop Menu -->
-  <nav class="hidden md:flex space-x-8 text-md font-semibold">
-    <a href="index.html" class="hover:text-[#213035] transition">Home</a>
-    <a href="about.html" class="hover:text-[#213035] transition">About us</a>
-    <a href="#" class="hover:text-[#213035] transition">Services</a>
-    <a href="#" class="hover:text-[#213035] transition">Insights</a>
-    <a href="#" class="hover:text-[#213035] transition">Careers</a>
-    <a href="#" class="hover:text-[#213035] transition">Contact Us</a>
-  </nav>
-
-  <div class="hidden md:flex">
-    <a href="#" class="px-5 py-2 bg-white/90 rounded-full hover:scale-105 duration-400 text-md font-semibold hover:bg-white shadow">Get a Quote</a>
-  </div>
-
-  <!-- Mobile Menu Toggle -->
-  <div class="md:hidden">
-    <button id="menu-toggle" class="text-2xl text-[#213035]">
-      <i class="fas fa-bars"></i>
-    </button>
+  <!-- Mobile Dropdown Menu -->
+  <div id="mobile-menu" class="hidden bg-[#E1EAEA] border-t border-gray-300">
+    <nav class="flex flex-col px-6 py-4 space-y-4 text-md font-semibold">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About Us</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="insights.html" class="nav-link">Insights</a>
+      <a href="career.html" class="nav-link">Careers</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="#" class="px-5 py-2 bg-white/90 rounded-full hover:scale-105 transition duration-300 text-md font-semibold hover:bg-white shadow w-fit">Get a Quote</a>
+    </nav>
   </div>
 </header>
 
+
 <!-- Mobile Menu -->
-<div id="mobile-menu" class="md:hidden hidden bg-white px-4 py-3 space-y-2">
+<!-- <div id="mobile-menu" class="md:hidden hidden bg-white px-4 py-3 space-y-2">
   <a href="index.html" class="block">Home</a>
   <a href="about.html" class="block">About us</a>
   <a href="#" class="block">Services</a>
   <a href="#" class="block">Insights</a>
   <a href="#" class="block">Careers</a>
   <a href="#" class="block font-medium">Contact Us</a>
-</div>
+</div> -->
 
 <!-- HERO SECTION -->
 <section class="relative w-full max-w-7xl mx-auto px-4 md:px-10 py-16 md:py-20 ">
@@ -225,16 +248,16 @@ and families make confident decisions in M&A, tax, compliance, and strategic gro
     </div>
 
     <!-- Arrow Button -->
-    <div class="mt-12 flex justify-end" data-aos="fade-left" data-aos-delay="400">
+    <a href="#services"><div class="mt-12 flex justify-end" data-aos="fade-left" data-aos-delay="400">
       <button class="bg-[#213035] text-white p-6 hover:bg-[#1a262b] transition-all duration-300">
         <i class="fas fa-arrow-down text-xl"></i>
       </button>
-    </div>
+    </div></a>
   </div>
 </section>
 
 <!-- Services -->
-<section class="bg-white py-16 px-4 sm:px-6 lg:px-20 xl:px-32 font-[Heebo]  overflow-x-hidden">
+<section id="services" class="bg-white py-16 px-4 sm:px-6 lg:px-20 xl:px-32 font-[Heebo]  overflow-x-hidden">
   <div class="max-w-7xl mx-auto">
     <!-- Section Heading -->
     <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-10">
@@ -462,7 +485,7 @@ and families make confident decisions in M&A, tax, compliance, and strategic gro
 </section>
 
 <!-- news -->
-<section class="bg-gray-50 py-12 px-4 md:px-12">
+<section class="bg-gray-50 py-12 px-4 md:px-12 overflow-x-hidden">
   <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-8">
     <!-- Left Title Section -->
     <div class="mb-6 md:mb-0 md:w-1/4">
@@ -604,7 +627,7 @@ and families make confident decisions in M&A, tax, compliance, and strategic gro
 
 
 <!-- CTA Section -->
-<section class="relative max-w-7xl mx-auto px-6 py-24 font-[Heebo] text-center">
+<section class="relative max-w-7xl mx-auto px-6 py-24 font-[Heebo] text-center overflow-x-hidden">
   <!-- <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-16 leading-tight text-[#213035]" 
       data-aos="fade-up" data-aos-duration="1000">
     See How <span class="text-[#C39A3B]">AI + Advisory</span><br />
@@ -637,7 +660,7 @@ and families make confident decisions in M&A, tax, compliance, and strategic gro
 
 
 <!-- footer -->
-<footer class="bg-white border-t border-gray-300 px-4">
+<footer class="bg-white border-t border-gray-300 px-4 overflow-x-hidden">
   <div class="max-w-6xl mx-auto text-center py-10 border-b border-[#213035] md:text-left">
     <!-- Logo -->
     <div class="flex flex-col items-center  mb-8">

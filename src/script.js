@@ -5,10 +5,10 @@ AOS.init({
   });
 
 // Mobile menu toggle
-document.getElementById('menu-toggle').addEventListener('click', () => {
-  const menu = document.getElementById('mobile-menu');
-  menu.classList.toggle('hidden');
-});
+// document.getElementById('menu-toggle').addEventListener('click', () => {
+//   const menu = document.getElementById('mobile-menu');
+//   menu.classList.toggle('hidden');
+// });
 
 
 //<!-- Counter Script ---------------------------------------------------->
@@ -79,6 +79,25 @@ const wrapper = document.getElementById("ctaWrapper");
 
 
 
+
+//<!-- JS for Mobile Menu + Active Links -->
+
+  const menuToggle = document.getElementById("menu-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuToggle.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+  // Active link underline effect
+  const navLinks = document.querySelectorAll(".nav-link");
+  const currentPath = window.location.pathname;
+
+  navLinks.forEach(link => {
+    if (link.getAttribute("href") && currentPath.includes(link.getAttribute("href"))) {
+      link.classList.add("active-link");
+    }
+  });
 
 
 
