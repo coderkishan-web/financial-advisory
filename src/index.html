@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="output.css" rel="stylesheet"> 
+  <title>Consultant Mockup</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Heebo&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+  <style>
+    
+  </style>
+</head>
+<body class="text-[#20282D] overflow-x-hidden">
+
+<!-- NAVBAR -->
+<header class="w-full mx-auto bg-[#E1EAEA] px-4 md:px-10 py-4 flex items-center justify-between border-b border-gray-300">
+  <div class="flex items-center space-x-2">
+    <img src="assets/images/trustone_logo.png" class="w-auto h-12 md:h-14"></img>
+  </div>
+
+  <!-- Desktop Menu -->
+  <nav class="hidden md:flex space-x-8 text-md font-semibold">
+    <a href="#" class="hover:text-[#213035] transition">Home</a>
+    <a href="#" class="hover:text-[#213035] transition">About us</a>
+    <a href="#" class="hover:text-[#213035] transition">Services</a>
+    <a href="#" class="hover:text-[#213035] transition">Insights</a>
+    <a href="#" class="hover:text-[#213035] transition">Careers</a>
+    <a href="#" class="hover:text-[#213035] transition">Contact Us</a>
+  </nav>
+
+  <div class="hidden md:flex">
+    <a href="#" class="px-5 py-2 bg-white/90 rounded-full hover:scale-105 duration-400 text-md font-semibold hover:bg-white shadow">Get a Quote</a>
+  </div>
+
+  <!-- Mobile Menu Toggle -->
+  <div class="md:hidden">
+    <button id="menu-toggle" class="text-2xl text-[#213035]">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="md:hidden hidden bg-white px-4 py-3 space-y-2">
+  <a href="#" class="block">Home</a>
+  <a href="#" class="block">About us</a>
+  <a href="#" class="block">Services</a>
+  <a href="#" class="block">Insights</a>
+  <a href="#" class="block">Careers</a>
+  <a href="#" class="block font-medium">Contact Us</a>
+</div>
+
+<!-- HERO SECTION -->
+<section class="relative w-full max-w-7xl mx-auto px-4 md:px-10 py-16 md:py-20 ">
+  <!-- <div class="absolute max-w-7xl mx-auto bg-[url('assets/images/illustration_bg.png')] bg-cover bg-no-repeat bg-center opacity-40 w-full h-full top-0"></div> -->
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center ">
+    <!-- Left Content -->
+    <div data-aos="fade-up">
+      <h1 class="text-3xl md:text-5xl font-bold font-sora leading-tight text-[#20282D] mb-6">
+        Advisory Powered by Law, Intelligence, and AI
+      </h1>
+      <p class="text-base lg:text-md text-[#20282D] mb-8">
+        We help businesses and investors make confident decisions with legal expertise and AI-driven insights.
+      </p>
+      <div class="flex space-x-4">
+        <a href="#" class="bg-[#C39A3B] hover:bg-[#d7b061] hover:scale-105 transition duration-400 px-6 py-3 rounded-full text-sm lg:text-md font-semibold">Request a Consultation</a>
+        <a href="#" class="bg-[#213035] hover:scale-105 transition duration-400 hover:bg-[#1b262b] text-white px-6 py-3 rounded-full text-sm lg:text-md font-medium">Explore Our AI Platform</a>
+      </div>
+    </div>
+
+    <!-- Right Image + Stats -->
+    <div class="relative w-full flex justify-center" data-aos="fade-left">
+      <div class="relative w-72 h-72 lg:w-[450px] lg:h-[450px] rounded-full border-[6px] border-white overflow-hidden shadow-xl">
+        <img src="assets/images/12.png" alt="Consultant" class="w-full h-full object-cover" />
+      </div>
+      <!-- Stat Box 1 -->
+      <div class="absolute left-14 lg:left-0 bottom-6 bg-[#213035] text-white px-4 py-2 text-sm rounded-lg shadow-lg">
+        <p class="font-bold text-lg">Global Reach</p>
+        <p class="text-xs">With clients in India, UK, US, and APAC</p>
+      </div>
+      <!-- Stat Box 2 -->
+      <div class="absolute right-14 lg:right-6 top-10 bg-[#213035] text-white px-4 py-2 text-sm rounded-lg shadow-lg">
+        <p class="font-bold text-lg">15+</p>
+        <p class="text-xs">Years of successful advisory</p>
+      </div>
+    </div>
+  </div>
+
+
+</section>
+
+<!-- USP Section with Glassmorphism + AOS -->
+<section 
+  class="relative rounded-3xl mx-auto max-w-7xl bg-[#1D3444] text-white font-[Heebo] py-16 px-4 sm:px-6 lg:px-20 xl:px-32 overflow-hidden" 
+  >
+
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+      <!-- Image -->
+      <div class="relative" data-aos="fade-right" data-aos-duration="1000">
+        <img src="assets/images/3.png" alt="About Us" class="w-full object-cover rounded-2xl shadow-2xl">
+        <div class="absolute inset-0 bg-black/20 rounded-2xl"></div>
+      </div>
+
+      <!-- USP Content -->
+      <div data-aos="fade-left" data-aos-duration="1000">
+        <p class="text-sm uppercase tracking-wide text-gray-300 mb-2">Why Choose Us</p>
+        <h2 class="text-3xl sm:text-4xl font-[Sora] font-bold mb-6 leading-tight">
+          Trusted Advisory, Powered by <span class="text-[#C39A3B]">Innovation</span>
+        </h2>
+        <p class="text-gray-300 mb-10">
+          We blend deep expertise with cutting-edge AI solutions, helping businesses grow 
+          faster, safer, and smarter.
+        </p>
+
+        <!-- USP Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <!-- Card 1 -->
+          <div class="flex items-start gap-3 p-4 rounded-xl bg-white/10 hover:bg-white/20 transition duration-300 transform hover:-translate-y-1 hover:shadow-lg" 
+               data-aos="zoom-in" data-aos-delay="100">
+            <i class="fas fa-square-poll-vertical text-[#C39A3B] text-xl mt-1"></i>
+            <div>
+              <!-- <h4 class="font-semibold">AI-Powered Insights</h4> -->
+              <p class="text-base text-gray-100">Proprietary AI-powered Due Diligence & Contract Analysis Platform</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="flex items-start gap-3 p-4 rounded-xl bg-white/10 hover:bg-white/20 transition duration-300 transform hover:-translate-y-1 hover:shadow-lg" 
+               data-aos="zoom-in" data-aos-delay="200">
+            <i class="fas fa-globe text-[#C39A3B] text-xl mt-1"></i>
+            <div>
+              <!-- <h4 class="font-semibold">Global Expertise</h4> -->
+              <p class="text-base text-gray-100">Cross-border Expertise in M&A, Tax, Compliance, and Strategy</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="flex items-start gap-3 p-4 rounded-xl bg-white/10 hover:bg-white/20 transition duration-300 transform hover:-translate-y-1 hover:shadow-lg" 
+               data-aos="zoom-in" data-aos-delay="300">
+            <i class="fas fa-user-shield text-[#C39A3B] text-xl mt-1"></i>
+            <div>
+              <!-- <h4 class="font-semibold">Trusted Advisors</h4> -->
+              <p class="text-base text-gray-100">Trusted Advisors to corporates, investors, startups, and family offices</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="flex items-start gap-3 p-4 rounded-xl bg-white/10 hover:bg-white/20 transition duration-300 transform hover:-translate-y-1 hover:shadow-lg" 
+               data-aos="zoom-in" data-aos-delay="400">
+            <i class="fas fa-lightbulb text-[#C39A3B] text-xl mt-1"></i>
+            <div>
+              <!-- <h4 class="font-semibold">Innovative Solutions</h4> -->
+              <p class="text-base text-gray-100">Integrated Legal + Commercial + AI Solutions</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- About -->
+<section class="bg-white text-[#20282D] font-[Heebo] py-16 px-4 sm:px-6 lg:px-20 xl:px-32">
+  <div class="max-w-7xl mx-auto">
+    <!-- Heading -->
+    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#213035] font-[Sora] leading-tight pb-8 border-b border-gray-300" data-aos="fade-up">
+      Turn Complexity Into Clarity With <br class="hidden sm:block" /> TrustOne Advisors
+    </h1>
+
+    <!-- Paragraph -->
+    <p class="text-base sm:text-lg my-10 max-w-3xl" data-aos="fade-up" data-aos-delay="100">
+      TrustOne Advisors is a new-age commercial consulting and legal advisory firm that blends deep
+subject-matter expertise with cutting-edge AI-powered platforms. We help businesses, investors,
+and families make confident decisions in M&A, tax, compliance, and strategic growth.
+
+    </p>
+
+    <!-- Counters Section -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mt-10">
+      
+      <!-- Counter 1 -->
+      <div class="flex items-center space-x-4" data-aos="fade-up" data-aos-delay="150">
+        <img src="assets/images/i1.png" alt="Clients" class="w-12 h-12">
+        <div>
+          <h3 class="counter text-2xl sm:text-3xl font-bold text-[#213035]" data-target="200" data-suffix="+">0</h3>
+          <p class="text-sm sm:text-base text-gray-600">Clients Served across industries</p>
+        </div>
+      </div>
+
+      <!-- Counter 2 -->
+      <div class="flex items-center space-x-4" data-aos="fade-up" data-aos-delay="200">
+        <img src="assets/images/i2.png" alt="Efficiency" class="w-12 h-12">
+        <div>
+          <h3 class="counter text-2xl sm:text-3xl font-bold text-[#213035]" data-target="97" data-suffix="%">0</h3>
+          <p class="text-sm sm:text-base text-gray-600">Proprietary tools with 97% technical efficiency</p>
+        </div>
+      </div>
+
+      <!-- Counter 3 -->
+      <div class="flex items-center space-x-4" data-aos="fade-up" data-aos-delay="250">
+        <img src="assets/images/i3.png" alt="Experience" class="w-12 h-12">
+        <div>
+          <h3 class="counter text-2xl sm:text-3xl font-bold text-[#213035]" data-target="30" data-suffix="+">0</h3>
+          <p class="text-sm sm:text-base text-gray-600">Years of Combined Leadership Experience</p>
+        </div>
+      </div>
+
+      <!-- Counter 4 -->
+      <div class="flex items-center space-x-4" data-aos="fade-up" data-aos-delay="300">
+        <img src="assets/images/i4.png" alt="Deals" class="w-12 h-12">
+        <div>
+          <h3 class="counter text-2xl sm:text-3xl font-bold text-[#213035]" data-target="500" data-prefix="$" data-suffix="M">0</h3>
+          <p class="text-sm sm:text-base text-gray-600">In Deals Advised (M&A, fundraising, restructuring)</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Arrow Button -->
+    <div class="mt-12 flex justify-end" data-aos="fade-left" data-aos-delay="400">
+      <button class="bg-[#213035] text-white p-6 hover:bg-[#1a262b] transition-all duration-300">
+        <i class="fas fa-arrow-down text-xl"></i>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="bg-white py-16 px-4 sm:px-6 lg:px-20 xl:px-32 font-[Heebo]">
+  <div class="max-w-7xl mx-auto">
+    <!-- Section Heading -->
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-10">
+      <div>
+        <p class="text-sm uppercase tracking-wide text-gray-500 mb-2" data-aos="fade-up">Our services</p>
+        <h2 class="text-3xl sm:text-4xl font-[Sora] font-bold text-[#213035]" data-aos="fade-up" data-aos-delay="100">
+          Smart Legal & Business Solutions<br class="hidden sm:block"/> for Every Need
+        </h2>
+      </div>
+      <button 
+        class="mt-4 sm:mt-0 px-6 py-3 bg-[#213035] rounded-full text-white hover:bg-[#1b262b] hover:scale-105 transition duration-300"
+        data-aos="fade-left"
+      >
+        Learn More
+      </button>
+    </div>
+
+    <!-- Service Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- Card Template -->
+      <div class="group [perspective:1000px]" data-aos="zoom-in">
+        <div class="relative h-48 w-full [transform-style:preserve-3d] transition-transform duration-700 group-hover:[transform:rotateY(180deg)]">
+          
+          <!-- Front -->
+          <div class="absolute inset-0 bg-gray-50 p-6 flex flex-col justify-between border border-gray-200 [backface-visibility:hidden]">
+            <span class="text-gray-400 font-bold pb-4 border-b-1 border-gray-300">01</span>
+            <div>
+              <h3 class="font-[Sora] font-semibold text-lg text-[#20282D]">M&A & Transactions</h3>
+              <p class="text-base mt-2 text-gray-600">Guidance in deal structuring, due diligence, and integration.</p>
+            </div>
+          </div>
+          
+          <!-- Back -->
+          <div class="absolute inset-0 bg-[#213035] text-white p-6 flex flex-col justify-between [transform:rotateY(180deg)] [backface-visibility:hidden]">
+            <span class="font-bold   pb-4 border-b-1 border-white/40">01</span>
+            <div>
+              <h3 class="font-[Sora] font-semibold text-lg">M&A & Transactions</h3>
+              <p class="text-base mt-2">Guidance in deal structuring, due diligence, and integration.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Repeat for other cards -->
+      <div class="group [perspective:1000px]" data-aos="zoom-in" data-aos-delay="100">
+        <div class="relative h-48 w-full [transform-style:preserve-3d] transition-transform duration-700 group-hover:[transform:rotateY(180deg)]">
+          <div class="absolute inset-0 bg-gray-50 p-6 flex flex-col justify-between border border-gray-200 [backface-visibility:hidden]">
+            <span class="text-gray-400 font-bold pb-4 border-b-1 border-gray-300">02</span>
+            <div>
+              <h3 class="font-[Sora] font-semibold text-lg text-[#20282D]">Tax & Regulatory Advisory</h3>
+              <p class="text-base mt-2 text-gray-600">AI-driven tax structuring and compliance for global operations.</p>
+            </div>
+          </div>
+          <div class="absolute inset-0 bg-[#213035] text-white p-6 flex flex-col justify-between [transform:rotateY(180deg)] [backface-visibility:hidden]">
+            <span class="font-bold pb-4 border-b-1 border-white/40">02</span>
+            <div>
+              <h3 class="font-[Sora] font-semibold text-lg">Tax & Regulatory Advisory</h3>
+              <p class="text-base mt-2">AI-driven tax structuring and compliance for global operations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group [perspective:1000px]" data-aos="zoom-in" data-aos-delay="200">
+        <div class="relative h-48 w-full [transform-style:preserve-3d] transition-transform duration-700 group-hover:[transform:rotateY(180deg)]">
+          <div class="absolute inset-0 bg-gray-50 p-6 flex flex-col justify-between border border-gray-200 [backface-visibility:hidden]">
+            <span class="text-gray-400 font-bold pb-4 border-b-1 border-gray-300">03</span>
+            <div>
+              <h3 class="font-[Sora] font-semibold text-lg text-[#20282D]">Business Strategy</h3>
+              <p class="text-base mt-2 text-gray-600">Smart strategies for fundraising, IPOs, and startup growth.</p>
+            </div>
+          </div>
+          <div class="absolute inset-0 bg-[#213035] text-white p-6 flex flex-col justify-between [transform:rotateY(180deg)] [backface-visibility:hidden]">
+            <span class="font-bold pb-4 border-b-1 border-white/40">03</span>
+            <div>
+              <h3 class="font-[Sora] font-semibold text-lg">Business Strategy</h3>
+              <p class="text-base mt-2">Smart strategies for fundraising, IPOs, and startup growth.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group [perspective:1000px]" data-aos="zoom-in" data-aos-delay="300">
+        <div class="relative h-48 w-full [transform-style:preserve-3d] transition-transform duration-700 group-hover:[transform:rotateY(180deg)]">
+          <div class="absolute inset-0 bg-gray-50 p-6 flex flex-col justify-between border border-gray-200 [backface-visibility:hidden]">
+            <span class="text-gray-400 font-bold pb-4 border-b-1 border-gray-300">04</span>
+            <div>
+              <h3 class="font-[Sora] font-semibold text-lg text-[#20282D]">Compliance & Governance</h3>
+              <p class="text-base mt-2 text-gray-600">Support for SEBI, company law, competition and real estate compliance.</p>
+            </div>
+          </div>
+          <div class="absolute inset-0 bg-[#213035] text-white p-6 flex flex-col justify-between [transform:rotateY(180deg)] [backface-visibility:hidden]">
+            <span class="font-bold pb-4 border-b-1 border-white/40">04</span>
+            <div>
+              <h3 class="font-[Sora] font-semibold text-lg">Compliance & Governance</h3>
+              <p class="text-base mt-2">Support for SEBI, company law, competition and real estate compliance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group [perspective:1000px]" data-aos="zoom-in" data-aos-delay="400">
+        <div class="relative h-48 w-full [transform-style:preserve-3d] transition-transform duration-700 group-hover:[transform:rotateY(180deg)]">
+          <div class="absolute inset-0 bg-gray-50 p-6 flex flex-col justify-between border border-gray-200 [backface-visibility:hidden]">
+            <span class="text-gray-400 font-bold pb-4 border-b-1 border-gray-300">05</span>
+            <div>
+              <h3 class="font-[Sora] font-semibold text-lg text-[#20282D]">Succession & Family Office</h3>
+              <p class="text-base mt-2 text-gray-600">Structured planning for wealth continuity, governance, and family legacy.</p>
+            </div>
+          </div>
+          <div class="absolute inset-0 bg-[#213035] text-white p-6 flex flex-col justify-between [transform:rotateY(180deg)] [backface-visibility:hidden]">
+            <span class="font-bold pb-4 border-b-1 border-white/40">05</span>
+            <div>
+              <h3 class="font-[Sora] font-semibold text-lg">Succession & Family Office</h3>
+              <p class="text-base mt-2">Structured planning for wealth continuity, governance, and family legacy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group [perspective:1000px]" data-aos="zoom-in" data-aos-delay="500">
+        <div class="relative h-48 w-full [transform-style:preserve-3d] transition-transform duration-700 group-hover:[transform:rotateY(180deg)]">
+          <div class="absolute inset-0 bg-gray-50 p-6 flex flex-col justify-between border border-gray-200 [backface-visibility:hidden]">
+            <span class="text-gray-400 font-bold pb-4 border-b-1 border-gray-300">06</span>
+            <div>
+              <h3 class="font-[Sora] font-semibold text-lg text-[#20282D]">AI-Powered Solutions</h3>
+              <p class="text-base mt-2 text-gray-600">Smart contract analysis and compliance monitoring with our proprietary AI.</p>
+            </div>
+          </div>
+          <div class="absolute inset-0 bg-[#213035] text-white p-6 flex flex-col justify-between [transform:rotateY(180deg)] [backface-visibility:hidden]">
+            <span class="font-bold pb-4 border-b-1 border-white/40">06</span>
+            <div>
+              <h3 class="font-[Sora] font-semibold text-lg">AI-Powered Solutions</h3>
+              <p class="text-base mt-2">Smart contract analysis and compliance monitoring with our proprietary AI.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- how we work -->
+<section class="bg-white py-16 px-4 sm:px-6 lg:px-20 xl:px-32">
+  <div class="max-w-6xl mx-auto">
+    <!-- Small heading -->
+    <p class="text-center text-md text-gray-500 mb-2" data-aos="fade-up">What we provide</p>
+    <!-- Main heading -->
+    <h2 class="text-center text-3xl sm:text-4xl font-bold mb-12" data-aos="fade-up" data-aos-delay="100">
+      How we work
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      
+      <!-- Left: Image -->
+      <div class="relative" data-aos="fade-right" data-aos-delay="200">
+        <img src="assets/images/1.png" alt="Teamwork" class="rounded-lg shadow-xl mx-auto object-cover w-[85%]">
+        
+        <!-- Overlay with avatars & text -->
+        <div class="absolute bottom-4 left-4 bg-white bg-opacity-80 backdrop-blur-sm rounded-lg px-4 py-2 flex items-center space-x-3 shadow-md">
+          <!-- Avatars -->
+          <div class="flex -space-x-2">
+            <img src="https://randomuser.me/api/portraits/women/8.jpg" class="w-8 h-8 rounded-full border border-white" alt="">
+            <img src="https://randomuser.me/api/portraits/men/66.jpg" class="w-8 h-8 rounded-full border border-white" alt="">
+            <img src="https://randomuser.me/api/portraits/women/27.jpg" class="w-8 h-8 rounded-full border border-white" alt="">
+            <img src="https://randomuser.me/api/portraits/men/58.jpg" class="w-8 h-8 rounded-full border border-white" alt="">
+          </div>
+          <!-- Text -->
+          <span class="text-sm text-gray-700 font-medium">10k+ satisfied clients</span>
+        </div>
+      </div>
+
+      <!-- Right: Steps -->
+      <div class="space-y-8">
+        <!-- Step 1 -->
+        <div class="flex items-start space-x-4" data-aos="fade-left" data-aos-delay="300">
+          <div>
+          <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center mb-4 bg-gray-100 rounded-lg text-gray-700 text-lg">
+            <i class="fas fa-handshake"></i>
+          </div>
+          
+            <h3 class="text-xl font-semibold">Preliminary Discussion</h3>
+            <p class="text-gray-600 text-md">
+              We start by arranging an introductory discussion to grasp your company’s objectives and obstacles.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="flex items-start space-x-4" data-aos="fade-left" data-aos-delay="400">
+          
+          <div>
+          <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center mb-4 bg-gray-100 rounded-lg text-gray-700 text-lg">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+         
+            <h3 class="text-xl font-semibold">Exploration and Investigation</h3>
+            <p class="text-gray-600 text-md">
+              Our team engages in thorough research to collect essential insights regarding your sector, target audience, rivals, and ongoing marketing strategies.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="flex items-start space-x-4" data-aos="fade-left" data-aos-delay="500">
+          <div>
+          <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center mb-4 bg-gray-100 rounded-lg text-gray-700 text-lg">
+            <i class="fas fa-file-alt"></i>
+          </div>
+            <h3 class="text-xl font-semibold">Formulation of a Strategy</h3>
+            <p class="text-gray-600 text-md">
+              Drawing from the gathered insights, we craft a marketing strategy that resonates with your business objectives.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- news -->
+<section class="bg-gray-50 py-12 px-4 md:px-12">
+  <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-8">
+    <!-- Left Title Section -->
+    <div class="mb-6 md:mb-0 md:w-1/4">
+      <p class="text-sm text-gray-500">News</p>
+      <h2 class="text-3xl font-semibold leading-tight mb-6">Our latest news</h2>
+      <button 
+        class="mt-4 sm:mt-0 px-6 py-3 bg-[#213035] rounded-full text-white hover:bg-[#1b262b] hover:scale-105 transition duration-300"
+        data-aos="fade-left"
+      >
+        View All
+      </button>
+    </div>
+
+    <!-- Swiper Container -->
+    <div class="md:w-3/4">
+      <div class="swiper myNewsSwiper">
+        <div class="swiper-wrapper">
+
+          <!-- News Card -->
+          <div class="swiper-slide">
+            <div class="max-w-xs pb-10 border-b-2 border-[#213035]">
+              <img src="assets/images/4.png" alt="news" class="w-full rounded-md mb-4">
+              <h3 class="font-semibold text-lg mb-2">Effective workplace communication strategies</h3>
+              <p class="text-sm text-gray-600">In the modern workplace, communication is the linchpin that holds everything together. Effective communication can boost productivity, foster collaboration. <a href="#"><span class="text-black font-medium">Read More</span></a></p>
+            </div>
+          </div>
+
+          <!-- News Card -->
+          <div class="swiper-slide">
+            <div class="max-w-xs pb-10 border-b-2 border-[#213035]">
+              <img src="assets/images/5.png" alt="news" class="w-full rounded-md mb-4">
+              <h3 class="font-semibold text-lg mb-2">The critical role of strategic planning in business</h3>
+              <p class="text-sm text-gray-600">In the ever-evolving landscape of business, success is not just about having a great idea, it’s about having a well-defined plan to turn that idea into reality. <a href="#"><span class="text-black font-medium">Read More</span></a></p>
+            </div>
+          </div>
+
+          <!-- News Card -->
+          <div class="swiper-slide">
+            <div class="max-w-xs pb-10 border-b-2 border-[#213035]">
+              <img src="assets/images/6.png" alt="news" class="w-full rounded-md mb-4">
+              <h3 class="font-semibold text-lg mb-2">A guide to effective leadership development</h3>
+              <p class="text-sm text-gray-600">Leadership is not just a title; it’s a skill that can be developed and refined over time. Effective leadership is crucial for guiding organizations toward success. <a href="#"><span class="text-black font-medium">Read More</span></a></p>
+            </div>
+          </div>
+
+          <!-- News Card -->
+          <div class="swiper-slide">
+            <div class="max-w-xs pb-10 border-b-2 border-[#213035]">
+              <img src="assets/images/8.png" alt="news" class="w-full rounded-md mb-4">
+              <h3 class="font-semibold text-lg mb-2">The critical role of strategic planning in business</h3>
+              <p class="text-sm text-gray-600">In the ever-evolving landscape of business, success is not just about having a great idea, it’s about having a well-defined plan to turn that idea into reality. <a href="#"><span class="text-black font-medium">Read More</span></a></p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Pagination -->
+        <!-- <div class="swiper-pagination"></div> -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- form -->
+ <section class="bg-gray-50 py-12 px-6 md:px-16">
+  <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+    
+    <!-- Left: Contact Form -->
+    <div class="max-w-md">
+      <h2 class="text-3xl font-bold text-gray-800 mb-4">Let’s get in touch</h2>
+      <p class="text-gray-600 mb-6">
+        If you possess any inquiries, queries, or are interested in conversing about how we can contribute to the expansion of your business, please feel free to contact us.
+      </p>
+
+      <form class="space-y-4">
+        <!-- Name Fields -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <input type="text" placeholder="First name" class="w-full border border-gray-500 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-500 outline-none" />
+          <input type="text" placeholder="Last name" class="w-full border border-gray-500 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-500 outline-none" />
+        </div>
+
+        <!-- Email & Phone -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <input type="email" placeholder="Email" class="w-full border border-gray-500 rounded-lg px-4 py-2 outline-none" />
+          <input type="tel" placeholder="Phone number" class="w-full border border-gray-500 rounded-lg px-4 py-2 outline-none" />
+        </div>
+
+        <!-- Subject -->
+        <input type="text" placeholder="" class="w-full border border-gray-500 rounded-lg px-4 py-2 outline-none" />
+
+        <!-- Message -->
+        <textarea placeholder="Message" rows="4" class="w-full border border-gray-500 rounded-lg px-4 py-2 outline-none"></textarea>
+
+        <!-- Submit Button -->
+        <button type="submit" class="w-full bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium py-3 rounded-full transition duration-200">
+          Submit
+        </button>
+      </form>
+    </div>
+
+    <!-- Right: Image -->
+    <div class="w-full h-full flex justify-center">
+      <img src="assets/images/11.jpg" alt="Contact Image" class="rounded-lg object-cover h-full max-h-[500px] " />
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="relative max-w-7xl mx-auto px-6 py-24 font-[Heebo] text-center">
+  <!-- <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-16 leading-tight text-[#213035]" 
+      data-aos="fade-up" data-aos-duration="1000">
+    See How <span class="text-[#C39A3B]">AI + Advisory</span><br />
+    Can Transform Your Business Decisions
+  </h2> -->
+
+  <!-- Card Wrapper -->
+  <div class="relative w-full max-w-3xl mx-auto h-80 perspective" id="ctaWrapper" data-aos="zoom-in" data-aos-duration="1200">
+    <!-- Back Card -->
+    <div id="backCard" 
+         class="absolute top-6 left-6 w-full h-full rounded-3xl flex items-center justify-center shadow-2xl z-0 bg-[#C39A3B] text-[#213035] overflow-hidden transition-transform duration-700 ease-out">
+      <!-- subtle texture overlay -->
+      <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/gplay.png')] opacity-30"></div>
+      <p class="relative text-lg font-semibold opacity-80">Trusted Advisory, Backed by AI</p>
+    </div>
+
+    <!-- Front Card -->
+    <div id="frontCard" 
+         class="relative w-full h-full rounded-3xl bg-[#213035] text-white flex flex-col items-center justify-center shadow-2xl z-10 transition-transform duration-700 ease-out">
+      <h2 class="text-2xl lg:text-4xl font-semibold mb-8">See How <span class="text-[#C39A3B]">AI + Advisory</span><br />
+    Can Transform Your Business Decisions</h2>
+      <div class="flex flex-wrap gap-4 justify-center">
+        <button class="px-6 py-3 border-2 border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Request Demo</button>
+        <button class="px-6 py-3 border-2 border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Explore Services</button>
+        <!-- <button class="px-6 py-3 bg-[#C39A3B] text-[#213035] rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Contact Us</button> -->
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- footer -->
+<footer class="bg-white border-t border-gray-300 px-4">
+  <div class="max-w-6xl mx-auto text-center py-10 border-b border-[#213035] md:text-left">
+    <!-- Logo -->
+    <div class="flex flex-col items-center  mb-8">
+      <a href="index.html"><img src="assets/images/trustone_logo.png" alt="Consultant Logo" class="h-12 md:h-14 mb-2"></a>
+      <!-- <span class="text-gray-800 font-medium">consultant</span> -->
+    </div>
+
+    <!-- Footer Links -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-8">
+      <div>
+        <h4 class="font-semibold text-sm mb-3">Support</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="#" class="hover:text-gray-900">Weekly Demos</a></li>
+          <li><a href="#" class="hover:text-gray-900">Contact Us</a></li>
+          <li><a href="#" class="hover:text-gray-900">Report a Bug</a></li>
+          <li><a href="#" class="hover:text-gray-900">Request a New Feature</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-sm mb-3">About</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="#" class="hover:text-gray-900">Gallery</a></li>
+          <li><a href="#" class="hover:text-gray-900">Catalogues</a></li>
+          <li><a href="#" class="hover:text-gray-900">Blog</a></li>
+          <li><a href="#" class="hover:text-gray-900">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-sm mb-3">Help</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="#" class="hover:text-gray-900">Help Center</a></li>
+          <li><a href="#" class="hover:text-gray-900">Information</a></li>
+          <li><a href="#" class="hover:text-gray-900">Community</a></li>
+          <li><a href="#" class="hover:text-gray-900">Creator Programme</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-sm mb-3">Product</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="#" class="hover:text-gray-900">Contact</a></li>
+          <li><a href="#" class="hover:text-gray-900">Reviews</a></li>
+          <li><a href="#" class="hover:text-gray-900">Dupe.fixomech</a></li>
+          <li><a href="#" class="hover:text-gray-900">Pricing</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-6xl flex justify-between mx-auto"> 
+    <p class="text-sm text-gray-600 py-6">© 2023 Consultant. All rights reserved.</p>
+    <!-- socials -->
+    <div class="flex justify-center space-x-4 py-6">
+      <a href="#" class="text-gray-600 hover:text-gray-900">
+        <i class="fab fa-facebook"></i>
+      </a>
+      <a href="#" class="text-gray-600 hover:text-gray-900">
+        <i class="fab fa-twitter"></i>
+      </a>
+      <a href="#" class="text-gray-600 hover:text-gray-900">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+    <p class="text-sm text-gray-600 py-6">Designed & Developed by <a href="https://benzenecorp.com" class="hover:text-gray-900">Benzene Corporation</a></p>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
