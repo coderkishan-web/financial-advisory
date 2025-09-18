@@ -55,67 +55,34 @@ AOS.init({
   });
 
 
-//card tilt ----------------------------------------------------------
-const wrapper = document.getElementById("ctaWrapper");
-  const backCard = document.getElementById("backCard");
-
-  // Hover tilt effect
-  wrapper.addEventListener("mouseenter", () => {
-    backCard.style.transform = "rotateY(-7deg) rotateX(4deg) scale(0.97)";
-  });
-
-  wrapper.addEventListener("mouseleave", () => {
-    backCard.style.transform = "rotateY(0deg) rotateX(0deg) scale(1)";
-  });
-
-  // Click toggle tilt
-  wrapper.addEventListener("click", () => {
-    if (backCard.style.transform.includes("rotateY")) {
-      backCard.style.transform = "rotateY(0deg) rotateX(0deg) scale(1)";
-    } else {
-      backCard.style.transform = "rotateY(-7deg) rotateX(4deg) scale(0.97)";
-    }
-  });
 
 
-
-
-// Mobile Menu Toggle
+// Mobile Menu Toggle ----------------------------------------------------------------
 const menuToggle = document.getElementById("menu-toggle");
 const mobileMenu = document.getElementById("mobile-menu");
 
-if (menuToggle) {
+if (menuToggle && mobileMenu) {
   menuToggle.addEventListener("click", () => {
     mobileMenu.classList.toggle("hidden");
   });
 }
 
-// Active link underline effect
+// Active link underline effect ------------------------------------------------------------
 const navLinks = document.querySelectorAll(".nav-link");
 
-// Get current page name (last part of path)
+// Get the current filename (last part of URL)
 let currentPage = window.location.pathname.split("/").pop();
 
-// Default to index.html if path is empty (root domain)
-if (currentPage === "") {
+// Default root → index.html
+if (!currentPage || currentPage === "/") {
   currentPage = "index.html";
 }
 
 navLinks.forEach(link => {
-  const linkPage = link.getAttribute("href").split("/").pop();
+  // Normalize link filename
+  let linkPage = link.getAttribute("href").split("/").pop();
 
   if (linkPage === currentPage) {
     link.classList.add("active-link");
   }
 });
-
-
-
-
-
-
-
-
-
-
-

@@ -18,7 +18,7 @@
 <!-- NAVBAR -->
 <header class="w-full bg-[#E1EAEA] border-b border-gray-300 font-[Heebo] sticky top-0 z-50">
   <div class="max-w-7xl mx-auto px-4 md:px-8">
-    <div class="flex items-center justify-around lg:grid lg:grid-cols-3 py-4">
+    <div class="flex items-center justify-between lg:justify-around lg:grid lg:grid-cols-3 py-4">
 
       <!-- Left Nav (lg only) -->
       <nav class="hidden lg:flex space-x-8 text-md font-semibold justify-start">
@@ -26,7 +26,6 @@
         <a href="about.html" class="nav-link">About Us</a>
         <a href="services.html" class="nav-link">Services</a>
         <a href="insights.html" class="nav-link">Insights</a>
-
       </nav>
 
       <!-- Logo Center (lg) -->
@@ -67,7 +66,7 @@
 </header>
 
 <!-- HERO SECTION -->
-<section class="relative w-full max-w-7xl mx-auto px-4 md:px-10 py-16 md:py-20 ">
+<section class="relative w-full max-w-7xl mx-auto px-4 md:px-10 py-16 md:py-20 overflow-x-hidden">
   <!-- <div class="absolute max-w-7xl mx-auto bg-[url('assets/images/illustration_bg.png')] bg-cover bg-no-repeat bg-center opacity-40 w-full h-full top-0"></div> -->
   <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center ">
     <!-- Left Content -->
@@ -90,14 +89,14 @@
         <img src="assets/images/12.png" alt="Consultant" class="w-full h-full object-cover" />
       </div>
       <!-- Stat Box 1 -->
-      <div class="absolute left-14 lg:left-0 bottom-6 bg-[#213035] text-white px-4 py-2 text-sm rounded-lg shadow-lg">
+      <div class="absolute left-0 -bottom-10 lg:left-0 lg:bottom-6 bg-[#213035] text-white px-4 py-2 text-sm rounded-lg shadow-lg">
         <p class="font-bold text-lg">Global Reach</p>
-        <p class="text-xs">With clients in India, UK, US, and APAC</p>
+        <p class="text-xs">Across India, UK, US, and APAC</p>
       </div>
       <!-- Stat Box 2 -->
-      <div class="absolute right-14 lg:right-6 top-10 bg-[#213035] text-white px-4 py-2 text-sm rounded-lg shadow-lg">
-        <p class="font-bold text-lg">15+</p>
-        <p class="text-xs">Years of successful advisory</p>
+      <div class="absolute right-0 -top-5 lg:right-6 lg:top-10 bg-[#213035] text-white px-4 py-2 text-sm rounded-lg shadow-lg">
+        <p class="font-bold text-lg">15+ Years</p>
+        <p class="text-xs">of successful advisory</p>
       </div>
     </div>
   </div>
@@ -645,25 +644,34 @@ and families make confident decisions in M&A, tax, compliance, and strategic gro
 </section>
 
 
-<!-- footer -->
-<footer class="bg-white border-t border-gray-300 px-4 overflow-x-hidden">
-  <div class="max-w-6xl mx-auto text-center py-10 border-b border-[#213035] md:text-left">
+<!-- Footer -->
+<footer class="bg-white border-t border-gray-300 font-[Heebo]">
+  <!-- Top Section -->
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-b border-[#213035]">
+    
     <!-- Logo -->
     <div class="flex flex-col items-center  mb-8">
-      <a href="index.html"><img src="assets/images/trustone_logo.png" alt="Consultant Logo" class="h-12 md:h-14 mb-2"></a>
-      <!-- <span class="text-gray-800 font-medium">consultant</span> -->
+      <a href="index.html">
+        <img src="assets/images/trustone_logo.png" alt="TrustOne Logo" class="h-12 md:h-14 mb-2">
+      </a>
     </div>
 
     <!-- Footer Links -->
-    <div class="grid grid-cols-2 sm:grid-cols-4 gap-8">
-      <!-- About TrustOne Advisors -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-center md:text-left">
+      
+      <!-- About TrustOne -->
       <div>
-        <h4 class="font-semibold text-md mb-3">About TrustOne Advisors</h4>
-        <p class="text-base text-gray-600">Premier advisory services combining chartered accounting and legal expertise for complex business challenges.</p>
+        <h4 class="font-semibold text-lg mb-3">About TrustOne Advisors</h4>
+        <p class="text-sm text-gray-600 leading-relaxed">
+          Premier advisory services combining chartered accounting and legal expertise 
+          to solve complex business challenges with clarity and confidence.
+        </p>
       </div>
+
+      <!-- Services -->
       <div>
-        <h4 class="font-semibold text-md mb-3">Services</h4>
-        <ul class="space-y-2 text-base text-gray-600">
+        <h4 class="font-semibold text-lg mb-3">Services</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
           <li><a href="#" class="hover:text-gray-900">Restructuring Services</a></li>
           <li><a href="#" class="hover:text-gray-900">Business Advisory</a></li>
           <li><a href="#" class="hover:text-gray-900">M&A Advisory</a></li>
@@ -672,47 +680,64 @@ and families make confident decisions in M&A, tax, compliance, and strategic gro
           <li><a href="#" class="hover:text-gray-900">Regulatory Services</a></li>
         </ul>
       </div>
+
+      <!-- Company -->
       <div>
-        <h4 class="font-semibold text-md mb-3">Company</h4>
-        <ul class="space-y-2 text-base text-gray-600">
+        <h4 class="font-semibold text-lg mb-3">Company</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
           <li><a href="about.html" class="hover:text-gray-900">About Us</a></li>
           <li><a href="about.html#team" class="hover:text-gray-900">Our Team</a></li>
           <li><a href="insights.html#blogs" class="hover:text-gray-900">Blogs</a></li>
           <li><a href="insights.html" class="hover:text-gray-900">Insights</a></li>
-          <li><a href="career.html" class="hover:text-gray-900">Career</a></li>
+          <li><a href="career.html" class="hover:text-gray-900">Careers</a></li>
           <li><a href="contact.html" class="hover:text-gray-900">Contact</a></li>
+        </ul>
+      </div>
 
-        </ul>
-      </div>
-      <!-- Contact Details -->
+      <!-- Contact -->
       <div>
-        <h4 class="font-semibold text-md mb-3">Contact</h4>
-        <ul class="space-y-2 text-base text-gray-600">
-          <li><a href="tel:+919004090839" target="_blank" class="hover:text-gray-900"><i class="fas fa-phone mr-2"></i> +91 9004090839</a></li>
-          <li><a href="mailto:advisor@trustone.consulting" target="_blank" class="hover:text-gray-900"><i class="fas fa-envelope mr-2"></i> advisor@trustone.consulting</a></li>
-          <li><a href="https://maps.app.goo.gl/aGsAZPnCyyqvUPiR7" target="_blank" class="hover:text-gray-900"><i class="fas fa-map-marker-alt mr-2"></i> Parinee Crescenzo, G Block BKC, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051</a></li>
+        <h4 class="font-semibold text-lg mb-3">Contact</h4>
+        <ul class="space-y-3 text-sm text-gray-600">
+          <li>
+            <a href="tel:+919004090839" target="_blank" class="hover:text-gray-900 flex items-center justify-center md:justify-start">
+              <i class="fas fa-phone mr-2 text-[#213035]"></i> +91 9004090839
+            </a>
+          </li>
+          <li>
+            <a href="mailto:advisor@trustone.consulting" target="_blank" class="hover:text-gray-900 flex items-center justify-center md:justify-start">
+              <i class="fas fa-envelope mr-2 text-[#213035]"></i> advisor@trustone.consulting
+            </a>
+          </li>
+          <li>
+            <a href="https://maps.app.goo.gl/aGsAZPnCyyqvUPiR7" target="_blank" class="hover:text-gray-900 flex items-start justify-center md:justify-start">
+              <i class="fas fa-map-marker-alt mr-2 text-[#213035] mt-1"></i> Parinee Crescenzo, G Block BKC, Bandra East, Mumbai, Maharashtra 400051
+            </a>
+          </li>
         </ul>
       </div>
-      
+
     </div>
   </div>
-  <div class="max-w-6xl flex justify-between mx-auto"> 
-    <p class="text-sm text-gray-600 py-6">© 2025 <a href="index.html">TrustOne Advisors</a>. All rights reserved.</p>
-    <!-- socials -->
-    <div class="flex justify-center space-x-4 py-6">
-      <a href="#" class="text-gray-600 hover:text-gray-900">
-        <i class="fab fa-facebook"></i>
-      </a>
-      <a href="#" class="text-gray-600 hover:text-gray-900">
-        <i class="fab fa-twitter"></i>
-      </a>
-      <a href="#" class="text-gray-600 hover:text-gray-900">
-        <i class="fab fa-instagram"></i>
-      </a>
+
+  <!-- Bottom Bar -->
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between py-6 space-y-4 md:space-y-0 text-center md:text-left">
+    
+    <p class="text-sm text-gray-600">© 2025 <a href="index.html">TrustOne Advisors</a>. All rights reserved.</p>
+    
+    <!-- Socials -->
+    <div class="flex justify-center space-x-4 text-gray-600">
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-facebook"></i></a>
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-linkedin"></i></a>
     </div>
-    <p class="text-sm text-gray-600 py-6">Designed & Developed by <a href="https://benzenecorp.com" class="hover:text-gray-900" target="_blank">Benzene Corporation</a></p>
+
+    <p class="text-sm text-gray-600">Designed & Developed by 
+      <a href="https://benzenecorp.com" target="_blank" class="hover:text-gray-900">Benzene Corporation</a>
+    </p>
   </div>
 </footer>
+
 
 <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
 <script src="script.js"></script>
@@ -773,5 +798,29 @@ const swiper = new Swiper(".myNewsSwiper", {
     }
   });
 </script>
+
+<script>
+  const wrapper = document.getElementById("ctaWrapper");
+  const backCard = document.getElementById("backCard");
+
+  // Hover tilt effect
+  wrapper.addEventListener("mouseenter", () => {
+    backCard.style.transform = "rotateY(-7deg) rotateX(4deg) scale(0.97)";
+  });
+
+  wrapper.addEventListener("mouseleave", () => {
+    backCard.style.transform = "rotateY(0deg) rotateX(0deg) scale(1)";
+  });
+
+  // Click toggle tilt
+  wrapper.addEventListener("click", () => {
+    if (backCard.style.transform.includes("rotateY")) {
+      backCard.style.transform = "rotateY(0deg) rotateX(0deg) scale(1)";
+    } else {
+      backCard.style.transform = "rotateY(-7deg) rotateX(4deg) scale(0.97)";
+    }
+  });
+</script>
+
 </body>
 </html>
