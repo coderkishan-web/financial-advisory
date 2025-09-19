@@ -78,7 +78,7 @@
   <div class="absolute inset-0 bg-[#1d3444]/30"></div>
   
   <!-- Content Container -->
-  <div class="relative z-10 h-full flex flex-col justify-end items-left px-28 py-12 ">
+  <div class="relative z-10 h-full flex flex-col justify-end items-left px-10 md:px-28 py-12 ">
       
       <!-- Main Heading -->
       <h1 class="text-2xl md:text-4xl lg:text-6xl font-bold text-white  mb-1 tracking-wide">
@@ -86,7 +86,7 @@
       </h1>
       
       <!-- Breadcrumb Navigation -->
-      <nav class="flex items-center space-x-3 text-base md:text-lg z-20">
+      <nav class="flex items-center space-x-3 text-sm md:text-lg z-20">
           <a href="index.html" class="text-white hover:text-blue-400 transition-colors duration-300 font-medium">
               Home
           </a>
@@ -99,10 +99,10 @@
 </section>
 
 <!-- main  -->
-<section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+<section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto overflow-hidden">
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20">
         <!-- Left Column -->
-        <div class="space-y-8">
+        <div class="space-y-8" data-aos="fade-up" data-aos-duration="1000">
             <!-- Small heading -->
             <p class="text-sm text-gray-600 font-medium" id="service-category"> Succession Planning</p>
             
@@ -113,7 +113,7 @@
         </div>
 
         <!-- Right Column -->
-        <div class="space-y-8">
+        <div class="space-y-8" data-aos="fade-right" data-aos-duration="1000">
             <!-- Description -->
             <div class="space-y-6">
                 <p class="text-gray-600 leading-relaxed" id="service-description">
@@ -155,17 +155,20 @@
     </div>
 
     <!-- Services Navigation -->
-    <div class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-6" data-aos="fade-up" data-aos-duration="1000">
         <!-- Service Item 1 -->
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Succession Planning"
                 data-heading="We help families structure generational wealth transfer"
-                data-description="Trusts, wills, family holding structures designed with tax efficiency and legal clarity. AI tools review contracts to uncover hidden obligations."
+                data-description="Structuring the transition of ownership or control across generations, designing trusts,
+wills, or family holding structures with both legal clarity and tax efficiency. AI tools help
+analyze generations of contracts and assets to identify latent obligations or structural
+weaknesses."
                 data-options="Ownership Transition & Trust Structures"
                 data-details='[
                     {"title": "Succession planning", "text": "Designing transition structures that align with family and tax objectives."},
                     {"title": "AI contract analysis", "text": "Scanning multi-generational contracts to identify risks and weaknesses."}
-                ]'>
+                ]'  data-aos="fade-right" data-aos-duration="2000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Succession Planning</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -178,12 +181,15 @@
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Family Governance"
                 data-heading="We establish governance frameworks for families"
-                data-description="Defining roles, decision-making, and conflict resolution pathways. AI ensures agreements are consistent and enforceable."
+                data-description="Governance frameworks that define roles, decision paths, conflict resolution among
+family members, trustee or board structure. Contracts or family agreements can be
+audited via AI to ensure consistency and enforceability.
+"
                 data-options="Governance Structures"
                 data-details='[
                     {"title": "Role clarity", "text": "Designing trustee/board roles and family decision pathways."},
                     {"title": "AI auditing", "text": "Checking contracts and governance agreements for enforceability."}
-                ]'>
+                ]' data-aos="fade-left" data-aos-duration="3000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Family Governance</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -196,12 +202,14 @@
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Wealth & Investment Management"
                 data-heading="We guide families in managing wealth and investments"
-                data-description="Private equity, real estate, and fund investments structured with regulatory and tax clarity, including asset protection strategies."
+                data-description="Advisory on investment structures, fund engagements, private equity or real estate
+investments; ensuring legal, tax, and regulatory obligations are well understood and
+managed. Also helping with asset protection strategies."
                 data-options="Investment & Wealth Advisory"
                 data-details='[
                     {"title": "Investment structures", "text": "Guidance on funds, private equity, and asset classes."},
                     {"title": "Asset protection", "text": "Ensuring legal and tax compliance while protecting wealth."}
-                ]'>
+                ]'  data-aos="fade-right" data-aos-duration="2000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Wealth & Investment Management</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -214,12 +222,13 @@
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Philanthropy & Social Impact Advisory"
                 data-heading="We help families structure impactful philanthropy"
-                data-description="Designing charitable trusts, foundations, and donor agreements that are compliant, effective, and aligned with family values."
+                data-description="Structuring philanthropic initiatives: trusts, foundations, donor agreements, regulatory  filings. Ensuring that giving is effective, legally sound, and compliant with laws
+governing charitable institutions."
                 data-options="Philanthropy Structures"
                 data-details='[
                     {"title": "Charitable foundations", "text": "Creating trusts and foundations with regulatory compliance."},
                     {"title": "Effective giving", "text": "Ensuring philanthropy is impactful, legal, and sustainable."}
-                ]'>
+                ]' data-aos="fade-left" data-aos-duration="3000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Philanthropy & Social Impact Advisory</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -232,12 +241,16 @@
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Insurance Management"
                 data-heading="We optimize insurance strategies for risk management"
-                data-description="Reviewing insurance policies, exclusions, and payout clauses to ensure complete coverage and risk transfer efficiency with AI analysis."
+                data-description="Reviewing insurance contracts, risk transfer mechanisms, ensuring policy terms,
+insurable interest, payout clauses are optimal; identifying gaps via AI contract analysis
+(liability clauses, exclusions etc.)
+.
+"
                 data-options="Insurance Advisory"
                 data-details='[
                     {"title": "Policy optimization", "text": "Analyzing contracts to fill coverage gaps."},
                     {"title": "Risk transfer", "text": "Ensuring optimal payout clauses and liability protections."}
-                ]'>
+                ]'  data-aos="fade-right" data-aos-duration="2000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Insurance Management</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -253,8 +266,8 @@
 
 
 
-    <!-- CTA Section -->
-<section class="relative max-w-7xl mx-auto px-6 py-24 font-[Heebo] text-center overflow-x-hidden">
+     <!-- CTA Section -->
+<section class="relative max-w-8xl mx-auto px-6 py-24 font-[Heebo] text-center overflow-x-hidden">
 
 
   <!-- Card Wrapper -->
@@ -270,36 +283,51 @@
     <!-- Front Card -->
     <div id="frontCard" 
          class="relative w-full h-full rounded-3xl bg-[#213035] text-white flex flex-col items-center justify-center shadow-2xl z-10 transition-transform duration-700 ease-out">
-      <h2 class="text-2xl lg:text-4xl font-semibold mb-8">See How <span class="text-[#C39A3B]">AI + Advisory</span><br />
+      <h2 class="text-xl lg:text-3xl font-semibold mb-8">See How <span class="text-[#C39A3B]">Succession Planning</span><br />
     Can Transform Your Business Decisions</h2>
       <div class="flex flex-wrap gap-4 justify-center">
-        <button class="px-6 py-3 border-2 border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Request Demo</button>
-        <button class="px-6 py-3 border-2 border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Explore Services</button>
+         <a href="contact.html">
+          <button class="px-6 py-3 border-2 text-sm md:text-lg border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Request Demo</button>
+
+        </a>
+        <a href="services.html">
+        <button class="px-6 py-3 border-2 text-sm md:text-lg border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Explore Services</button>
+
+        </a>
         <!-- <button class="px-6 py-3 bg-[#C39A3B] text-[#213035] rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Contact Us</button> -->
       </div>
     </div>
   </div>
 </section>
 
-<!-- footer -->
-<footer class="bg-white border-t border-gray-300 px-4 overflow-x-hidden">
-  <div class="max-w-6xl mx-auto text-center py-10 border-b border-[#213035] md:text-left">
+<!-- Footer -->
+<footer class="bg-white border-t border-gray-300 font-[Heebo]">
+  <!-- Top Section -->
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-b border-[#213035]">
+    
     <!-- Logo -->
     <div class="flex flex-col items-center  mb-8">
-      <a href="index.html"><img src="assets/images/trustone_logo.png" alt="Consultant Logo" class="h-12 md:h-14 mb-2"></a>
-      <!-- <span class="text-gray-800 font-medium">consultant</span> -->
+      <a href="index.html">
+        <img src="assets/images/trustone_logo.png" alt="TrustOne Logo" class="h-12 md:h-14 mb-2">
+      </a>
     </div>
 
     <!-- Footer Links -->
-    <div class="grid grid-cols-2 sm:grid-cols-4 gap-8">
-      <!-- About TrustOne Advisors -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-center md:text-left">
+      
+      <!-- About TrustOne -->
       <div>
-        <h4 class="font-semibold text-md mb-3">About TrustOne Advisors</h4>
-        <p class="text-base text-gray-600">Premier advisory services combining chartered accounting and legal expertise for complex business challenges.</p>
+        <h4 class="font-semibold text-lg mb-3">About TrustOne Advisors</h4>
+        <p class="text-sm text-gray-600 leading-relaxed">
+          Premier advisory services combining chartered accounting and legal expertise 
+          to solve complex business challenges with clarity and confidence.
+        </p>
       </div>
+
+      <!-- Services -->
       <div>
-        <h4 class="font-semibold text-md mb-3">Services</h4>
-        <ul class="space-y-2 text-base text-gray-600">
+        <h4 class="font-semibold text-lg mb-3">Services</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
           <li><a href="#" class="hover:text-gray-900">Restructuring Services</a></li>
           <li><a href="#" class="hover:text-gray-900">Business Advisory</a></li>
           <li><a href="#" class="hover:text-gray-900">M&A Advisory</a></li>
@@ -308,47 +336,64 @@
           <li><a href="#" class="hover:text-gray-900">Regulatory Services</a></li>
         </ul>
       </div>
-      <div>
-        <h4 class="font-semibold text-md mb-3">Company</h4>
-        <ul class="space-y-2 text-base text-gray-600">
-          <li><a href="about.html" class="hover:text-gray-900">About Us</a></li>
-          <li><a href="#" class="hover:text-gray-900">Our Team</a></li>
-          <li><a href="#" class="hover:text-gray-900">Blogs</a></li>
-          <li><a href="#" class="hover:text-gray-900">Insights</a></li>
-          <li><a href="#" class="hover:text-gray-900">Career</a></li>
-          <li><a href="#" class="hover:text-gray-900">Contact</a></li>
 
-        </ul>
-      </div>
-      <!-- Contact Details -->
+      <!-- Company -->
       <div>
-        <h4 class="font-semibold text-md mb-3">Contact</h4>
-        <ul class="space-y-2 text-base text-gray-600">
-          <li><a href="tel:+919004090839" class="hover:text-gray-900"><i class="fas fa-phone mr-2"></i> +91 9004090839</a></li>
-          <li><a href="mailto:advisor@trustone.consulting" class="hover:text-gray-900"><i class="fas fa-envelope mr-2"></i> advisor@trustone.consulting</a></li>
-          <li><a href="https://maps.app.goo.gl/aGsAZPnCyyqvUPiR7" class="hover:text-gray-900"><i class="fas fa-map-marker-alt mr-2"></i> Parinee Crescenzo, G Block BKC, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051</a></li>
+        <h4 class="font-semibold text-lg mb-3">Company</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="about.html" class="hover:text-gray-900">About Us</a></li>
+          <li><a href="about.html#team" class="hover:text-gray-900">Our Team</a></li>
+          <li><a href="insights.html#blogs" class="hover:text-gray-900">Blogs</a></li>
+          <li><a href="insights.html" class="hover:text-gray-900">Insights</a></li>
+          <li><a href="career.html" class="hover:text-gray-900">Careers</a></li>
+          <li><a href="contact.html" class="hover:text-gray-900">Contact</a></li>
         </ul>
       </div>
-      
+
+      <!-- Contact -->
+      <div>
+        <h4 class="font-semibold text-lg mb-3">Contact</h4>
+        <ul class="space-y-3 text-sm text-gray-600">
+          <li>
+            <a href="tel:+919004090839" target="_blank" class="hover:text-gray-900 flex items-center justify-center md:justify-start">
+              <i class="fas fa-phone mr-2 text-[#213035]"></i> +91 9004090839
+            </a>
+          </li>
+          <li>
+            <a href="mailto:advisor@trustone.consulting" target="_blank" class="hover:text-gray-900 flex items-center justify-center md:justify-start">
+              <i class="fas fa-envelope mr-2 text-[#213035]"></i> advisor@trustone.consulting
+            </a>
+          </li>
+          <li>
+            <a href="https://maps.app.goo.gl/aGsAZPnCyyqvUPiR7" target="_blank" class="hover:text-gray-900 flex items-start justify-center md:justify-start">
+              <i class="fas fa-map-marker-alt mr-2 text-[#213035] mt-1"></i> Parinee Crescenzo, G Block BKC, Bandra East, Mumbai, Maharashtra 400051
+            </a>
+          </li>
+        </ul>
+      </div>
+
     </div>
   </div>
-  <div class="max-w-6xl flex justify-between mx-auto"> 
-    <p class="text-sm text-gray-600 py-6">© 2025 <a href="index.html">TrustOne Advisors</a>. All rights reserved.</p>
-    <!-- socials -->
-    <div class="flex justify-center space-x-4 py-6">
-      <a href="#" class="text-gray-600 hover:text-gray-900">
-        <i class="fab fa-facebook"></i>
-      </a>
-      <a href="#" class="text-gray-600 hover:text-gray-900">
-        <i class="fab fa-twitter"></i>
-      </a>
-      <a href="#" class="text-gray-600 hover:text-gray-900">
-        <i class="fab fa-instagram"></i>
-      </a>
+
+  <!-- Bottom Bar -->
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between py-6 space-y-4 md:space-y-0 text-center md:text-left">
+    
+    <p class="text-sm text-gray-600">© 2025 <a href="index.html">TrustOne Advisors</a>. All rights reserved.</p>
+    
+    <!-- Socials -->
+    <div class="flex justify-center space-x-4 text-gray-600">
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-facebook"></i></a>
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-linkedin"></i></a>
     </div>
-    <p class="text-sm text-gray-600 py-6">Designed & Developed by <a href="https://benzenecorp.com" class="hover:text-gray-900">Benzene Corporation</a></p>
+
+    <p class="text-sm text-gray-600">Designed & Developed by 
+      <a href="https://benzenecorp.com" target="_blank" class="hover:text-gray-900">Benzene Corporation</a>
+    </p>
   </div>
 </footer>
+
 
     <script>
         // Interactive functionality

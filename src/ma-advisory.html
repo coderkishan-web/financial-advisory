@@ -78,7 +78,7 @@
   <div class="absolute inset-0 bg-[#1d3444]/30"></div>
   
   <!-- Content Container -->
-  <div class="relative z-10 h-full flex flex-col justify-end items-left px-28 py-12 ">
+  <div class="relative z-10 h-full flex flex-col justify-end items-left px-10 md:px-28 py-12 ">
       
       <!-- Main Heading -->
       <h1 class="text-2xl md:text-4xl lg:text-6xl font-bold text-white  mb-1 tracking-wide">
@@ -86,7 +86,7 @@
       </h1>
       
       <!-- Breadcrumb Navigation -->
-      <nav class="flex items-center space-x-3 text-base md:text-lg z-20">
+      <nav class="flex items-center space-x-3 text-sm md:text-lg z-20">
           <a href="index.html" class="text-white hover:text-blue-400 transition-colors duration-300 font-medium">
               Home
           </a>
@@ -99,10 +99,10 @@
 </section>
 
 <!-- main  -->
-<section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+<section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto overflow-hidden">
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20">
         <!-- Left Column -->
-        <div class="space-y-8">
+        <div class="space-y-8" data-aos="fade-up" data-aos-duration="1000">
             <!-- Small heading -->
             <p class="text-sm text-gray-600 font-medium" id="service-category">M&A Advisory & Transaction Services</p>
             
@@ -113,7 +113,7 @@
         </div>
 
         <!-- Right Column -->
-        <div class="space-y-8">
+        <div class="space-y-8" data-aos="fade-right" data-aos-duration="1000">
             <!-- Description -->
             <div class="space-y-6">
                 <p class="text-gray-600 leading-relaxed" id="service-description">
@@ -159,17 +159,20 @@
     </div>
 
     <!-- Services Navigation -->
-    <div class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-6" >
         <!-- Service Item 1 -->
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Inbound Investment Advisory"
                 data-heading="We support investors entering or expanding in India"
-                data-description="Structuring investments for compliance with foreign investment laws, tax treaties, and regulatory approvals while optimizing capital allocation and repatriation."
+                data-description="We assist foreign or domestic investors looking to enter or expand in India. This includes
+structuring investments to comply with foreign investment laws, tax treaties, and
+regulatory approvals, while optimizing for repatriation, currency risk, and capital
+allocation."
                 data-options="Investment Structuring & Compliance"
                 data-details='[
                     {"title": "Regulatory approvals", "text": "We ensure compliance with FDI laws, SEBI guidelines, and other Indian regulatory frameworks."},
                     {"title": "Tax optimization", "text": "Our team structures deals to minimize tax leakage and manage currency risks effectively."}
-                ]'>
+                ]' data-aos="fade-right" data-aos-duration="2000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Inbound Investment Advisory</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -182,12 +185,15 @@
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Outbound Advisory"
                 data-heading="We help businesses expand globally"
-                data-description="Navigate international tax, regulatory restrictions, and treaties with our AI-driven compliance and risk analysis."
+                data-description="If your business is expanding globally, we help you navigate cross-border complexities:
+international tax, regulatory trade restrictions, transfer pricing, and treaties. Our AI
+platform analyzes large portfolios and contracts to spot risk, tax leakage, or compliance
+gaps in foreign jurisdictions."
                 data-options="Global Expansion Strategy"
                 data-details='[
                     {"title": "Cross-border tax", "text": "We handle transfer pricing and treaty implications for global transactions."},
                     {"title": "Compliance review", "text": "Our AI platform identifies compliance gaps and regulatory risks across jurisdictions."}
-                ]'>
+                ]'  data-aos="fade-left" data-aos-duration="3000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Outbound Advisory</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -200,12 +206,14 @@
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Private Equity & Venture Capital"
                 data-heading="We support PE and VC investors across the deal cycle"
-                data-description="From sourcing to exit, we align governance, investor rights, valuation, and risk exposure for maximum value."
+                data-description="We support investors in deal sourcing, investment structuring, exit strategy, and portfolio
+monitoring. From due diligence through to exit, we help ensure alignment of governance,
+investor rights, valuation, and risk exposure."
                 data-options="Investment Lifecycle Support"
                 data-details='[
                     {"title": "Deal sourcing", "text": "We help identify, evaluate, and structure potential investment opportunities."},
                     {"title": "Exit strategy", "text": "Our team ensures smooth divestment and maximized returns at exit."}
-                ]'>
+                ]'  data-aos="fade-right" data-aos-duration="2000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Private Equity & Venture Capital</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -218,12 +226,15 @@
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Transaction Advisory & Structuring"
                 data-heading="We craft optimal deal structures"
-                data-description="From equity buyouts to risk-sharing terms, our AI-driven simulations compare tax, compliance, and risk outcomes."
+                data-description="Crafting the right deal terms is critical. We design optimal terms for stock vs. asset sale,
+equity buyout, earn-outs, minority protections, and risk sharing. Our AI-platform helps
+simulate multiple structures, comparing tax cost, deal risk, compliance implications
+instantly"
                 data-options="Deal Structuring Support"
                 data-details='[
                     {"title": "Equity structuring", "text": "We design terms balancing investor protections, earn-outs, and compliance risks."},
                     {"title": "Risk analysis", "text": "Our AI tools compare multiple deal structures instantly for cost and compliance."}
-                ]'>
+                ]' data-aos="fade-left" data-aos-duration="3000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Transaction Advisory & Structuring</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -236,12 +247,16 @@
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Due Diligence & Valuation"
                 data-heading="We provide in-depth due diligence and valuation"
-                data-description="Financial, tax, commercial, and regulatory due diligence backed by advanced AI analytics for risk and valuation insights."
+                data-description="Acquiring a company is one thing; integrating it successfully is another. We advise on
+cultural, financial, operational integration; ensuring contracts inherited are compliant; tax
+clean-ups; and legal obligations are met. Our AI tools expedite contract reviews and
+integration due diligence so that nothing is missed.
+"
                 data-options="Pre-Transaction Assurance"
                 data-details='[
                     {"title": "Comprehensive due diligence", "text": "Covering legal, tax, commercial, and financial aspects for informed decision-making."},
                     {"title": "Valuation services", "text": "We provide business, IP, and fairness valuations using DCF, market multiples, and asset-based methods."}
-                ]'>
+                ]'  data-aos="fade-right" data-aos-duration="2000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Due Diligence & Valuation</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -253,12 +268,17 @@
 <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
         data-category="Post-Deal Integration & Support"
         data-heading="We ensure seamless cultural, financial, and operational integration"
-        data-description="Acquiring a company is just the start. We guide you through integration across financial, operational, and compliance aspects, ensuring obligations are met and risks minimized."
+        data-description="Before any transaction, you need to know exactly what you're acquiring or partnering
+with. We provide detailed financial, legal, tax, commercial and regulatory due diligence.
+Valuation services include business valuation (using DCF, market multiples, asset-based
+approaches), intangible asset valuation (IP, brands), and fairness opinions. Our AI
+platform assists by rapidly processing large volumes of contractual, regulatory, and
+financial data to highlight risks, obligations, and valuation drivers."
         data-options="Integration & Compliance Support"
         data-details='[
             {"title": "Operational integration", "text": "We assist with cultural, financial, and process integration to ensure smooth transitions."},
             {"title": "AI-driven compliance", "text": "Our AI tools expedite contract reviews, tax clean-ups, and due diligence so nothing is overlooked."}
-        ]'>
+        ]' data-aos="fade-left" data-aos-duration="3000">
     <div class="flex justify-between items-center">
         <span class="text-gray-900 font-medium">Post-Deal Integration & Support</span>
         <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -272,8 +292,8 @@
 
 
 
-    <!-- CTA Section -->
-<section class="relative max-w-7xl mx-auto px-6 py-24 font-[Heebo] text-center overflow-x-hidden">
+     <!-- CTA Section -->
+<section class="relative max-w-8xl mx-auto px-6 py-24 font-[Heebo] text-center overflow-x-hidden">
 
 
   <!-- Card Wrapper -->
@@ -289,36 +309,51 @@
     <!-- Front Card -->
     <div id="frontCard" 
          class="relative w-full h-full rounded-3xl bg-[#213035] text-white flex flex-col items-center justify-center shadow-2xl z-10 transition-transform duration-700 ease-out">
-      <h2 class="text-2xl lg:text-4xl font-semibold mb-8">See How <span class="text-[#C39A3B]">AI + Advisory</span><br />
+      <h2 class="text-xl lg:text-3xl font-semibold mb-8">See How <span class="text-[#C39A3B]">M&A Advisory & Transaction</span><br />
     Can Transform Your Business Decisions</h2>
       <div class="flex flex-wrap gap-4 justify-center">
-        <button class="px-6 py-3 border-2 border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Request Demo</button>
-        <button class="px-6 py-3 border-2 border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Explore Services</button>
+         <a href="contact.html">
+          <button class="px-6 py-3 border-2 text-sm md:text-lg border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Request Demo</button>
+
+        </a>
+        <a href="services.html">
+        <button class="px-6 py-3 border-2 text-sm md:text-lg border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Explore Services</button>
+
+        </a>
         <!-- <button class="px-6 py-3 bg-[#C39A3B] text-[#213035] rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Contact Us</button> -->
       </div>
     </div>
   </div>
 </section>
 
-<!-- footer -->
-<footer class="bg-white border-t border-gray-300 px-4 overflow-x-hidden">
-  <div class="max-w-6xl mx-auto text-center py-10 border-b border-[#213035] md:text-left">
+<!-- Footer -->
+<footer class="bg-white border-t border-gray-300 font-[Heebo]">
+  <!-- Top Section -->
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-b border-[#213035]">
+    
     <!-- Logo -->
     <div class="flex flex-col items-center  mb-8">
-      <a href="index.html"><img src="assets/images/trustone_logo.png" alt="Consultant Logo" class="h-12 md:h-14 mb-2"></a>
-      <!-- <span class="text-gray-800 font-medium">consultant</span> -->
+      <a href="index.html">
+        <img src="assets/images/trustone_logo.png" alt="TrustOne Logo" class="h-12 md:h-14 mb-2">
+      </a>
     </div>
 
     <!-- Footer Links -->
-    <div class="grid grid-cols-2 sm:grid-cols-4 gap-8">
-      <!-- About TrustOne Advisors -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-center md:text-left">
+      
+      <!-- About TrustOne -->
       <div>
-        <h4 class="font-semibold text-md mb-3">About TrustOne Advisors</h4>
-        <p class="text-base text-gray-600">Premier advisory services combining chartered accounting and legal expertise for complex business challenges.</p>
+        <h4 class="font-semibold text-lg mb-3">About TrustOne Advisors</h4>
+        <p class="text-sm text-gray-600 leading-relaxed">
+          Premier advisory services combining chartered accounting and legal expertise 
+          to solve complex business challenges with clarity and confidence.
+        </p>
       </div>
+
+      <!-- Services -->
       <div>
-        <h4 class="font-semibold text-md mb-3">Services</h4>
-        <ul class="space-y-2 text-base text-gray-600">
+        <h4 class="font-semibold text-lg mb-3">Services</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
           <li><a href="#" class="hover:text-gray-900">Restructuring Services</a></li>
           <li><a href="#" class="hover:text-gray-900">Business Advisory</a></li>
           <li><a href="#" class="hover:text-gray-900">M&A Advisory</a></li>
@@ -327,47 +362,64 @@
           <li><a href="#" class="hover:text-gray-900">Regulatory Services</a></li>
         </ul>
       </div>
-      <div>
-        <h4 class="font-semibold text-md mb-3">Company</h4>
-        <ul class="space-y-2 text-base text-gray-600">
-          <li><a href="about.html" class="hover:text-gray-900">About Us</a></li>
-          <li><a href="#" class="hover:text-gray-900">Our Team</a></li>
-          <li><a href="#" class="hover:text-gray-900">Blogs</a></li>
-          <li><a href="#" class="hover:text-gray-900">Insights</a></li>
-          <li><a href="#" class="hover:text-gray-900">Career</a></li>
-          <li><a href="#" class="hover:text-gray-900">Contact</a></li>
 
-        </ul>
-      </div>
-      <!-- Contact Details -->
+      <!-- Company -->
       <div>
-        <h4 class="font-semibold text-md mb-3">Contact</h4>
-        <ul class="space-y-2 text-base text-gray-600">
-          <li><a href="tel:+919004090839" class="hover:text-gray-900"><i class="fas fa-phone mr-2"></i> +91 9004090839</a></li>
-          <li><a href="mailto:advisor@trustone.consulting" class="hover:text-gray-900"><i class="fas fa-envelope mr-2"></i> advisor@trustone.consulting</a></li>
-          <li><a href="https://maps.app.goo.gl/aGsAZPnCyyqvUPiR7" class="hover:text-gray-900"><i class="fas fa-map-marker-alt mr-2"></i> Parinee Crescenzo, G Block BKC, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051</a></li>
+        <h4 class="font-semibold text-lg mb-3">Company</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="about.html" class="hover:text-gray-900">About Us</a></li>
+          <li><a href="about.html#team" class="hover:text-gray-900">Our Team</a></li>
+          <li><a href="insights.html#blogs" class="hover:text-gray-900">Blogs</a></li>
+          <li><a href="insights.html" class="hover:text-gray-900">Insights</a></li>
+          <li><a href="career.html" class="hover:text-gray-900">Careers</a></li>
+          <li><a href="contact.html" class="hover:text-gray-900">Contact</a></li>
         </ul>
       </div>
-      
+
+      <!-- Contact -->
+      <div>
+        <h4 class="font-semibold text-lg mb-3">Contact</h4>
+        <ul class="space-y-3 text-sm text-gray-600">
+          <li>
+            <a href="tel:+919004090839" target="_blank" class="hover:text-gray-900 flex items-center justify-center md:justify-start">
+              <i class="fas fa-phone mr-2 text-[#213035]"></i> +91 9004090839
+            </a>
+          </li>
+          <li>
+            <a href="mailto:advisor@trustone.consulting" target="_blank" class="hover:text-gray-900 flex items-center justify-center md:justify-start">
+              <i class="fas fa-envelope mr-2 text-[#213035]"></i> advisor@trustone.consulting
+            </a>
+          </li>
+          <li>
+            <a href="https://maps.app.goo.gl/aGsAZPnCyyqvUPiR7" target="_blank" class="hover:text-gray-900 flex items-start justify-center md:justify-start">
+              <i class="fas fa-map-marker-alt mr-2 text-[#213035] mt-1"></i> Parinee Crescenzo, G Block BKC, Bandra East, Mumbai, Maharashtra 400051
+            </a>
+          </li>
+        </ul>
+      </div>
+
     </div>
   </div>
-  <div class="max-w-6xl flex justify-between mx-auto"> 
-    <p class="text-sm text-gray-600 py-6">© 2025 <a href="index.html">TrustOne Advisors</a>. All rights reserved.</p>
-    <!-- socials -->
-    <div class="flex justify-center space-x-4 py-6">
-      <a href="#" class="text-gray-600 hover:text-gray-900">
-        <i class="fab fa-facebook"></i>
-      </a>
-      <a href="#" class="text-gray-600 hover:text-gray-900">
-        <i class="fab fa-twitter"></i>
-      </a>
-      <a href="#" class="text-gray-600 hover:text-gray-900">
-        <i class="fab fa-instagram"></i>
-      </a>
+
+  <!-- Bottom Bar -->
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between py-6 space-y-4 md:space-y-0 text-center md:text-left">
+    
+    <p class="text-sm text-gray-600">© 2025 <a href="index.html">TrustOne Advisors</a>. All rights reserved.</p>
+    
+    <!-- Socials -->
+    <div class="flex justify-center space-x-4 text-gray-600">
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-facebook"></i></a>
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-linkedin"></i></a>
     </div>
-    <p class="text-sm text-gray-600 py-6">Designed & Developed by <a href="https://benzenecorp.com" class="hover:text-gray-900">Benzene Corporation</a></p>
+
+    <p class="text-sm text-gray-600">Designed & Developed by 
+      <a href="https://benzenecorp.com" target="_blank" class="hover:text-gray-900">Benzene Corporation</a>
+    </p>
   </div>
 </footer>
+
 
     <script>
         // Interactive functionality

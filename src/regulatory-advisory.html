@@ -78,7 +78,7 @@
   <div class="absolute inset-0 bg-[#1d3444]/30"></div>
   
   <!-- Content Container -->
-  <div class="relative z-10 h-full flex flex-col justify-end items-left px-28 py-12 ">
+  <div class="relative z-10 h-full flex flex-col justify-end items-left px-10 md:px-28 py-12 ">
       
       <!-- Main Heading -->
       <h1 class="text-2xl md:text-4xl lg:text-6xl font-bold text-white  mb-1 tracking-wide">
@@ -86,7 +86,7 @@
       </h1>
       
       <!-- Breadcrumb Navigation -->
-      <nav class="flex items-center space-x-3 text-base md:text-lg z-20">
+      <nav class="flex items-center space-x-3 text-sm md:text-lg z-20">
           <a href="index.html" class="text-white hover:text-blue-400 transition-colors duration-300 font-medium">
               Home
           </a>
@@ -99,10 +99,10 @@
 </section>
 
 <!-- main  -->
-<section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+<section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto overflow-hidden">
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20">
         <!-- Left Column -->
-        <div class="space-y-8">
+        <div class="space-y-8" data-aos="fade-up" data-aos-duration="1000">
             <!-- Small heading -->
             <p class="text-sm text-gray-600 font-medium" id="service-category">Regulatory & Compliance Advisory</p>
             
@@ -114,13 +114,12 @@
         </div>
 
         <!-- Right Column -->
-        <div class="space-y-8">
+        <div class="space-y-8" data-aos="fade-right" data-aos-duration="1000">
             <!-- Description -->
             <div class="space-y-6">
                 <p class="text-gray-600 leading-relaxed" id="service-description">
-                    TrustOne Advisors provides a framework for compliance that integrates law and technology. 
-                    From company law to securities regulations and transaction taxes, 
-                    our expertise ensures you stay ahead of regulatory risks while optimizing governance and compliance.
+                   Regulations are rapidly evolving; non-compliance can cost far more than the investment in
+getting them right. We marry legal insight with tech monitoring to keep you ahead.
                 </p>
                 
                 <div>
@@ -158,17 +157,19 @@
     </div>
 
     <!-- Services Navigation -->
-    <div class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-6" data-aos="fade-up" data-aos-duration="1000">
         <!-- Service Item 1 -->
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Company Law & Corporate Governance"
                 data-heading="We safeguard governance and compliance frameworks"
-                data-description="Drafting shareholder agreements, board policies, Companies Act compliance, secretarial audits. AI tools scan contracts to highlight governance risks."
+                data-description="Drafting and ensuring the enforceability of shareholder agreements, board governance
+frameworks, compliance with Companies Act, secretarial audits. AI tools help scan
+existing contracts and corporate records to highlight potential governance risks"
                 data-options="Corporate Governance & Compliance"
                 data-details='[
                     {"title": "Shareholder agreements", "text": "Ensuring enforceability and compliance with corporate law."},
                     {"title": "AI governance scan", "text": "AI reviews contracts and corporate records to flag risks."}
-                ]'>
+                ]' data-aos="fade-left" data-aos-duration="3000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Company Law & Corporate Governance</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -181,12 +182,14 @@
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Competition Law"
                 data-heading="We help businesses navigate antitrust and merger regulations"
-                data-description="Advisory on antitrust, dominance, merger control filings. AI scans contracts to identify competition risk clauses."
+                data-description="Advisory on antitrust issues, abuse of dominance, merger control filings. Contracts and
+commercial practices are reviewed to ensure no inadvertent contravention. Our AI model
+scans your standard commercial contracts to flag competition risk clauses."
                 data-options="Competition Law Compliance"
                 data-details='[
                     {"title": "Antitrust advisory", "text": "Ensuring contracts and practices don’t breach competition law."},
                     {"title": "AI contract scan", "text": "AI reviews standard contracts to flag potential risks."}
-                ]'>
+                ]'  data-aos="fade-right" data-aos-duration="2000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Competition Law</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -199,12 +202,16 @@
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Securities Laws / SEBI Advisory"
                 data-heading="We ensure investor agreements and disclosures comply with SEBI"
-                data-description="Guidance on disclosures, insider trading, takeovers, fundraising. AI reviews contracts for compliance triggers."
+                data-description="From disclosure obligations, insider trading regulations, takeovers, fundraising under
+SEBI regulations. We ensure all material contracts, financial terms, and investor
+communications comply. AI helps in reviewing investor agreements and contracts for
+trigger events.
+"
                 data-options="Securities & SEBI Compliance"
                 data-details='[
                     {"title": "Investor agreements", "text": "Ensuring fundraising and contracts meet SEBI regulations."},
                     {"title": "AI compliance review", "text": "AI checks for disclosure obligations and compliance issues."}
-                ]'>
+                ]' data-aos="fade-left" data-aos-duration="3000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Securities Laws / SEBI Advisory</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -217,12 +224,16 @@
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Real Estate & Development Regulations"
                 data-heading="We help you manage complex real estate regulatory obligations"
-                data-description="Guidance on land use, approvals, zoning laws, contract reviews. AI maps regulatory obligations in large portfolios."
+                data-description="Real estate contracts often have hidden obligations — development agreements, land
+use, approvals, stamp duty, zoning laws. We guide regulatory compliance and also
+review contracts (sale, lease, joint ventures) for exposure. AI platform surveys large
+contract portfolios to map regulatory obligations.
+"
                 data-options="Real Estate Compliance"
                 data-details='[
                     {"title": "Contract reviews", "text": "Reviewing sale, lease, and JV agreements for hidden obligations."},
                     {"title": "AI regulatory mapping", "text": "AI surveys contract portfolios to map compliance duties."}
-                ]'>
+                ]'  data-aos="fade-right" data-aos-duration="2000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Real Estate & Development Regulations</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -235,12 +246,14 @@
         <button class="service-item group text-left border-b border-gray-200 pb-4 hover:border-[#C39A3B] transition-colors duration-300" 
                 data-category="Stamp Duty, Property & Transaction Taxes"
                 data-heading="We structure deals to reduce tax burden and ensure filings"
-                data-description="Advisory on large contracts, property acquisitions, transfers, and leases. Structuring for tax efficiency and compliance."
+                data-description="Large commercial contracts, property acquisitions, transfers or leases often attract
+transaction taxes or stamp duty. We advise structuring to reduce tax burden, ensure
+correct filings, avoid backward liabilities."
                 data-options="Transaction & Tax Structuring"
                 data-details='[
                     {"title": "Stamp duty optimization", "text": "Structuring to minimize stamp duty liability."},
                     {"title": "Tax compliance", "text": "Ensuring filings and avoiding backward liabilities."}
-                ]'>
+                ]' data-aos="fade-left" data-aos-duration="3000">
             <div class="flex justify-between items-center">
                 <span class="text-gray-900 font-medium">Stamp Duty, Property & Transaction Taxes</span>
                 <svg class="w-5 h-5 text-[#C39A3B] transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
@@ -255,8 +268,8 @@
 
 
 
-    <!-- CTA Section -->
-<section class="relative max-w-7xl mx-auto px-6 py-24 font-[Heebo] text-center overflow-x-hidden">
+      <!-- CTA Section -->
+<section class="relative max-w-8xl mx-auto px-6 py-24 font-[Heebo] text-center overflow-x-hidden">
 
 
   <!-- Card Wrapper -->
@@ -272,36 +285,51 @@
     <!-- Front Card -->
     <div id="frontCard" 
          class="relative w-full h-full rounded-3xl bg-[#213035] text-white flex flex-col items-center justify-center shadow-2xl z-10 transition-transform duration-700 ease-out">
-      <h2 class="text-2xl lg:text-4xl font-semibold mb-8">See How <span class="text-[#C39A3B]">AI + Advisory</span><br />
+      <h2 class="text-xl lg:text-3xl font-semibold mb-8">See How <span class="text-[#C39A3B]">Regulatory & Compliance Advisory</span><br />
     Can Transform Your Business Decisions</h2>
       <div class="flex flex-wrap gap-4 justify-center">
-        <button class="px-6 py-3 border-2 border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Request Demo</button>
-        <button class="px-6 py-3 border-2 border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Explore Services</button>
+         <a href="contact.html">
+          <button class="px-6 py-3 border-2 text-sm md:text-lg border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Request Demo</button>
+
+        </a>
+        <a href="services.html">
+        <button class="px-6 py-3 border-2 text-sm md:text-lg border-[#C39A3B] text-white rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Explore Services</button>
+
+        </a>
         <!-- <button class="px-6 py-3 bg-[#C39A3B] text-[#213035] rounded-full font-semibold shadow-md hover:shadow-xl hover:scale-105 transition">Contact Us</button> -->
       </div>
     </div>
   </div>
 </section>
 
-<!-- footer -->
-<footer class="bg-white border-t border-gray-300 px-4 overflow-x-hidden">
-  <div class="max-w-6xl mx-auto text-center py-10 border-b border-[#213035] md:text-left">
+<!-- Footer -->
+<footer class="bg-white border-t border-gray-300 font-[Heebo]">
+  <!-- Top Section -->
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-b border-[#213035]">
+    
     <!-- Logo -->
     <div class="flex flex-col items-center  mb-8">
-      <a href="index.html"><img src="assets/images/trustone_logo.png" alt="Consultant Logo" class="h-12 md:h-14 mb-2"></a>
-      <!-- <span class="text-gray-800 font-medium">consultant</span> -->
+      <a href="index.html">
+        <img src="assets/images/trustone_logo.png" alt="TrustOne Logo" class="h-12 md:h-14 mb-2">
+      </a>
     </div>
 
     <!-- Footer Links -->
-    <div class="grid grid-cols-2 sm:grid-cols-4 gap-8">
-      <!-- About TrustOne Advisors -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-center md:text-left">
+      
+      <!-- About TrustOne -->
       <div>
-        <h4 class="font-semibold text-md mb-3">About TrustOne Advisors</h4>
-        <p class="text-base text-gray-600">Premier advisory services combining chartered accounting and legal expertise for complex business challenges.</p>
+        <h4 class="font-semibold text-lg mb-3">About TrustOne Advisors</h4>
+        <p class="text-sm text-gray-600 leading-relaxed">
+          Premier advisory services combining chartered accounting and legal expertise 
+          to solve complex business challenges with clarity and confidence.
+        </p>
       </div>
+
+      <!-- Services -->
       <div>
-        <h4 class="font-semibold text-md mb-3">Services</h4>
-        <ul class="space-y-2 text-base text-gray-600">
+        <h4 class="font-semibold text-lg mb-3">Services</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
           <li><a href="#" class="hover:text-gray-900">Restructuring Services</a></li>
           <li><a href="#" class="hover:text-gray-900">Business Advisory</a></li>
           <li><a href="#" class="hover:text-gray-900">M&A Advisory</a></li>
@@ -310,47 +338,64 @@
           <li><a href="#" class="hover:text-gray-900">Regulatory Services</a></li>
         </ul>
       </div>
-      <div>
-        <h4 class="font-semibold text-md mb-3">Company</h4>
-        <ul class="space-y-2 text-base text-gray-600">
-          <li><a href="about.html" class="hover:text-gray-900">About Us</a></li>
-          <li><a href="#" class="hover:text-gray-900">Our Team</a></li>
-          <li><a href="#" class="hover:text-gray-900">Blogs</a></li>
-          <li><a href="#" class="hover:text-gray-900">Insights</a></li>
-          <li><a href="#" class="hover:text-gray-900">Career</a></li>
-          <li><a href="#" class="hover:text-gray-900">Contact</a></li>
 
-        </ul>
-      </div>
-      <!-- Contact Details -->
+      <!-- Company -->
       <div>
-        <h4 class="font-semibold text-md mb-3">Contact</h4>
-        <ul class="space-y-2 text-base text-gray-600">
-          <li><a href="tel:+919004090839" class="hover:text-gray-900"><i class="fas fa-phone mr-2"></i> +91 9004090839</a></li>
-          <li><a href="mailto:advisor@trustone.consulting" class="hover:text-gray-900"><i class="fas fa-envelope mr-2"></i> advisor@trustone.consulting</a></li>
-          <li><a href="https://maps.app.goo.gl/aGsAZPnCyyqvUPiR7" class="hover:text-gray-900"><i class="fas fa-map-marker-alt mr-2"></i> Parinee Crescenzo, G Block BKC, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051</a></li>
+        <h4 class="font-semibold text-lg mb-3">Company</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="about.html" class="hover:text-gray-900">About Us</a></li>
+          <li><a href="about.html#team" class="hover:text-gray-900">Our Team</a></li>
+          <li><a href="insights.html#blogs" class="hover:text-gray-900">Blogs</a></li>
+          <li><a href="insights.html" class="hover:text-gray-900">Insights</a></li>
+          <li><a href="career.html" class="hover:text-gray-900">Careers</a></li>
+          <li><a href="contact.html" class="hover:text-gray-900">Contact</a></li>
         </ul>
       </div>
-      
+
+      <!-- Contact -->
+      <div>
+        <h4 class="font-semibold text-lg mb-3">Contact</h4>
+        <ul class="space-y-3 text-sm text-gray-600">
+          <li>
+            <a href="tel:+919004090839" target="_blank" class="hover:text-gray-900 flex items-center justify-center md:justify-start">
+              <i class="fas fa-phone mr-2 text-[#213035]"></i> +91 9004090839
+            </a>
+          </li>
+          <li>
+            <a href="mailto:advisor@trustone.consulting" target="_blank" class="hover:text-gray-900 flex items-center justify-center md:justify-start">
+              <i class="fas fa-envelope mr-2 text-[#213035]"></i> advisor@trustone.consulting
+            </a>
+          </li>
+          <li>
+            <a href="https://maps.app.goo.gl/aGsAZPnCyyqvUPiR7" target="_blank" class="hover:text-gray-900 flex items-start justify-center md:justify-start">
+              <i class="fas fa-map-marker-alt mr-2 text-[#213035] mt-1"></i> Parinee Crescenzo, G Block BKC, Bandra East, Mumbai, Maharashtra 400051
+            </a>
+          </li>
+        </ul>
+      </div>
+
     </div>
   </div>
-  <div class="max-w-6xl flex justify-between mx-auto"> 
-    <p class="text-sm text-gray-600 py-6">© 2025 <a href="index.html">TrustOne Advisors</a>. All rights reserved.</p>
-    <!-- socials -->
-    <div class="flex justify-center space-x-4 py-6">
-      <a href="#" class="text-gray-600 hover:text-gray-900">
-        <i class="fab fa-facebook"></i>
-      </a>
-      <a href="#" class="text-gray-600 hover:text-gray-900">
-        <i class="fab fa-twitter"></i>
-      </a>
-      <a href="#" class="text-gray-600 hover:text-gray-900">
-        <i class="fab fa-instagram"></i>
-      </a>
+
+  <!-- Bottom Bar -->
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between py-6 space-y-4 md:space-y-0 text-center md:text-left">
+    
+    <p class="text-sm text-gray-600">© 2025 <a href="index.html">TrustOne Advisors</a>. All rights reserved.</p>
+    
+    <!-- Socials -->
+    <div class="flex justify-center space-x-4 text-gray-600">
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-facebook"></i></a>
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="hover:text-gray-900"><i class="fab fa-linkedin"></i></a>
     </div>
-    <p class="text-sm text-gray-600 py-6">Designed & Developed by <a href="https://benzenecorp.com" class="hover:text-gray-900">Benzene Corporation</a></p>
+
+    <p class="text-sm text-gray-600">Designed & Developed by 
+      <a href="https://benzenecorp.com" target="_blank" class="hover:text-gray-900">Benzene Corporation</a>
+    </p>
   </div>
 </footer>
+
 
     <script>
         // Interactive functionality
